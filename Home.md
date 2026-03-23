@@ -11,10 +11,10 @@
 <tr>
 <td width="1200" valign="top"><h4>OpenVic</h4>
  <ul>
-  <li><a href="https://www.openvic.com/">Website</a></li>
-  <li><a href="https://discord.gg/vM4E3BFkqH">Discord</a></li>
-  <li><a href="https://www.youtube.com/@OpenVicProject">Videos</a></li>
-  <li><a href="https://www.youtube.com/playlist?list=PLhJpK3gw2nb-BJ90zcGxAKVI0uky7mrSk">Team Discussion Streams</a></li>
+  <li><a href="https://www.openvic.com/"><img src="https://img.shields.io/badge/Website-Color?color=3B1919" height="22" align="middle"></a></li>
+  <li><a href="https://discord.gg/vM4E3BFkqH"><img src="https://img.shields.io/badge/Discord-Color?logo=discord&color=1F1F1F" height="22" align="middle"></a></li>
+  <li><a href="https://www.youtube.com/@OpenVicProject"><img src="https://img.shields.io/badge/Youtube-Color?logo=youtube&logoColor=FF0033&color=212121" height="22" align="middle"></a></li>
+  <li><a href="https://www.youtube.com/@OpenVicProject"><img src="https://img.shields.io/badge/Youtube-Team%20Discussion%20Streams-Color?logo=youtube&logoColor=FF0033&labelColor=212121&color=0E0E0E" height="22" align="middle"></a></li>
  </ul>
 </td>
 <td width="1200" valign="top"><h4>Releases</h4>
@@ -42,11 +42,11 @@
 
 <table>
 <tr>
-<td width="2400" valign="top"><h4>Developer Documentation</h4>
+<td width="2400" valign="top"><h4>External Resources</h4>
  <ul>
-  <li><a href="https://vic2.paradoxwikis.com/Victoria_2_Wiki">Victoria 2 Wiki</a></li>
-  <li><a href="https://store.steampowered.com/app/42960/Victoria_II/">Victoria 2 on Steam</a></li>
-  <li><a href="https://www.gog.com/en/game/victoria_ii_civil_war_edition">Victoria 2 on GOG</a></li>
+  <li><a href="https://vic2.paradoxwikis.com/Victoria_2_Wiki"><img src="https://img.shields.io/badge/Victoria%202%20Wiki-Color?logo=paradoxinteractive&color=5C0E02" height="22" align="middle"></a></li>
+  <li><a href="https://store.steampowered.com/app/42960/Victoria_II/"><img src="https://img.shields.io/badge/Steam-Victoria%202-Color?logo=steam&labelColor=1F1F1F&color=0E0E0E" height="22" align="middle"></a></li>
+  <li><a href="https://www.gog.com/en/game/victoria_ii_civil_war_edition"><img src="https://img.shields.io/badge/GOG-Victoria%202-Color?logo=gogdotcom&labelColor=86328A&color=0E0E0E" height="22" align="middle"></a></li>
  </ul>
 </td>
 </tr>
