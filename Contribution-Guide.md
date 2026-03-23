@@ -3,8 +3,7 @@
 1. Clone [OpenVic](https://github.com/OpenVicProject/OpenVic):
 
    ```sh
-   git clone https://github.com/OpenVicProject/OpenVic.git
-   git submodule update --init --recursive
+   git clone --recursive https://github.com/OpenVicProject/OpenVic.git
    ```
 1. [Configure your Development Environment](Configuring-An-Development-Environment)
 1. [Build with SCons](Build-With-Scons):
