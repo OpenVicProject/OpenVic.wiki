@@ -22,6 +22,6 @@
 - [Debugging](Project-Debugging)
 - [Documentation](Project-Documentation)
 - [Victoria 2 Research](Victoria-2-Research)
-- [Godot Documentation](https://docs.godotengine.org/)
 - [OpenVic Simulation Wiki](https://github.com/OpenVicProject/OpenVic-Simulation/wiki)
+- [<img src="https://img.shields.io/badge/Godot-Documentation-Color?logo=godotengine&labelColor=1F1F1F&color=478CBF" height="22" align="middle">](https://docs.godotengine.org/)
 
