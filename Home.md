@@ -3,7 +3,7 @@
 <tr>
 <th width="600" align="center" valign="middle"><h3><a href="../Victoria-2-Status">Victoria 2 Compatibility Status</a></h3></th>
 <th width="800" align="center" valign="middle"><h3><a href="https://www.openvic.com/faqs/">Frequently Asked Questions (FAQ)</a></h3></th>
-<th width="600" align="center" valign="middle"><h3><a href="Contribution-Guide">Contribution Guide</a></h3></th>
+<th width="600" align="center" valign="middle"><h3><a href="./Contribution-Guide">Contribution Guide</a></h3></th>
 </tr>
 </table>
 
