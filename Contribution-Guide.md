@@ -21,6 +21,7 @@
 - [Testing](Project-Testing)
 - [Debugging](Project-Debugging)
 - [Documentation](Project-Documentation)
+- [Victoria 2 Research](Victoria-2-Research)
 - [Godot Documentation](https://docs.godotengine.org/)
 - [OpenVic Simulation Wiki](https://github.com/OpenVicProject/OpenVic-Simulation/wiki)
 
