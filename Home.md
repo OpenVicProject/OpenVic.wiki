@@ -14,7 +14,7 @@
   <li><a href="https://www.openvic.com/"><img src="https://img.shields.io/badge/Website-Color?color=3B1919" height="22" align="middle"></a></li>
   <li><a href="https://discord.gg/vM4E3BFkqH"><img src="https://img.shields.io/badge/Discord-Color?logo=discord&color=1F1F1F" height="22" align="middle"></a></li>
   <li><a href="https://www.youtube.com/@OpenVicProject"><img src="https://img.shields.io/badge/Youtube-Color?logo=youtube&logoColor=FF0033&color=212121" height="22" align="middle"></a></li>
-  <li><a href="https://www.youtube.com/@OpenVicProject"><img src="https://img.shields.io/badge/Youtube-Team%20Discussion%20Streams-Color?logo=youtube&logoColor=FF0033&labelColor=212121&color=0E0E0E" height="22" align="middle"></a></li>
+  <li><a href="https://www.youtube.com/playlist?list=PLhJpK3gw2nb-BJ90zcGxAKVI0uky7mrSk"><img src="https://img.shields.io/badge/Youtube-Team%20Discussion%20Streams-Color?logo=youtube&logoColor=FF0033&labelColor=212121&color=0E0E0E" height="22" align="middle"></a></li>
  </ul>
 </td>
 <td width="1200" valign="top"><h4>Releases</h4>
