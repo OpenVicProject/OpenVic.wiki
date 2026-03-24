@@ -81,7 +81,7 @@ git commit -am "<Message>"
 where `<Message>` is the first line of the commit, also used as the title of the commit.
 
 You can specify what specific files to add to the commit with `git add <file>` or use `git add -A` to add every file not referenced in `.gitignore`.
-To commit in that case you than run:
+To commit in that case you then run:
 ```sh
 git commit -m "<Message>"
 ```
@@ -128,7 +128,7 @@ To rebase, you must first fetch the origin to ensure its up to date
 ```sh
 git fetch origin
 ```
-than you can rebase, in this case to the master branch
+then you can rebase, in this case to the master branch
 ```sh
 git rebase origin/master
 ```
@@ -152,7 +152,7 @@ git rebase -i HEAD~<commit count>
 ```
 if you are squashing your branch down without reference to master, where `commit count` is the amounts of non-merge commits contained in your branch.
 
-This will than run git rebase in interactive mode, which allows fine control over what to do with commits. You may see something like
+This will then run git rebase in interactive mode, which allows fine control over what to do with commits. You may see something like
 ```sh
 pick 24a0751 Update README.md for Archlinux users
 pick 0e408c8 Add Window Override
@@ -204,14 +204,14 @@ To begin using first checkout the commit or branch with the issue, for example s
 ```sh
 git checkout origin master
 ```
-than run:
+then run:
 ```sh
 git bisect start
 git bisect bad
 ```
 This marks the `master` as a `bad` commit.
 
-Than get the last commit or tag where the issue was not found, for this example we'll use commit `0e408c8`, run:
+Then get the last commit or tag where the issue was not found, for this example we'll use commit `0e408c8`, run:
 ```sh
 git bisect good 0e408c8
 ```
@@ -225,7 +225,7 @@ else if it does have the issue run:
 ```sh
 git bisect bad
 ```
-than Git will checkout another commit for you to test, keep repeating this process marking commits as either `good` or `bad` until it says `<sha> is the first bad commit` in which you will have found the first commit with the issue.
+then Git will checkout another commit for you to test, keep repeating this process marking commits as either `good` or `bad` until it says `<sha> is the first bad commit` in which you will have found the first commit with the issue.
 
 > [!IMPORTANT]
 > Always [update your clone's submodules](#Update-Submodules) after each checkout.
