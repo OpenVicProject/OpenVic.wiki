@@ -7,8 +7,9 @@
 ### Windows
 1. Download the <a href="https://www.python.org/downloads/">latest version of Python</a>.<br>
    - Check "Add python.exe to PATH" and use the "Install Now" option.
-2. Open Command Prompt (`cmd` in Start Menu) or Windows Powershell and run `python -m pip install scons==4.7.0`.
+1. Open Command Prompt (`cmd` in Start Menu) or Windows Powershell and run `python -m pip install scons==4.7.0`.
 1. Download Godot version listed in the [README](https://github.com/OpenVicProject/OpenVic/blob/master/README.md) and extract.
+1. Install the [Visual Studio Community](https://www.visualstudio.com/vs/community/) C++ Tools.
 
 ### Linux
 #### Ubuntu/Debian
