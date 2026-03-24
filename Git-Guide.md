@@ -39,6 +39,9 @@ To update all the repository's submodules, inside the repository run:
 git submodule update --init --recursive
 ```
 
+> [!WARNING]
+> If any of your submodules contain any changes which have not been committed, Git will not warn you and will erase all of them. Be careful when updating submodules.
+
 ### Branching
 Branching can set the cloned repository to a different `HEAD` commit without modifying a previous sequence of commits.
 
@@ -226,4 +229,9 @@ than Git will checkout another commit for you to test, keep repeating this proce
 
 > [!IMPORTANT]
 > Always [update your clone's submodules](#Update-Submodules) after each checkout.
+
+To end a bisect early run:
+```sh
+git bisect reset
+```
 
