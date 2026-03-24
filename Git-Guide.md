@@ -230,7 +230,7 @@ than Git will checkout another commit for you to test, keep repeating this proce
 > [!IMPORTANT]
 > Always [update your clone's submodules](#Update-Submodules) after each checkout.
 
-To end a bisect early run:
+To end a bisect early, run:
 ```sh
 git bisect reset
 ```
