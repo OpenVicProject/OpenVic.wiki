@@ -14,7 +14,7 @@ git clone --recursive https://github.com/OpenVicProject/OpenVic.git <name>
 > ```
 > git remote add upstream https://github.com/OpenVicProject/OpenVic.git
 > ```
-> And replace every use of `origin` with `upstream` instead.
+> You can replace every use of `origin` with `upstream` when you wish to [`pull`](#Pulling)/`fetch`/`checkout` (or [`push`](#Pushing)) the `upstream` repository instead of your repository.
 
 ### Pulling
 To update the current branch of your clone of the repository to the latest commit, inside the repository run:
