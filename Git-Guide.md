@@ -64,6 +64,57 @@ git checkout -b <new-branch>
 ```
 Use this to create new branches to work on, especially for making Pull Requests.
 
+> [!TIP]
+> Git comes with `git gui` which is an interactive tool handy for handling adding files, committing, pushing, and branching. If you prefer using a GUI it is recommended.
+
+### Committing
+To commit changes to all tracked files, inside the repository run:
+```sh
+git commit -am "<Message>"
+```
+where `<Message>` is the first line of the commit, also used as the title of the commit.
+
+You can specify what specific files to add to the commit with `git add <file>` or use `git add -A` to add every file not referenced in `.gitignore`.
+To commit in that case you than run:
+```sh
+git commit -m "<Message>"
+```
+
+To write multiple lines you can keep adding `-m "<Next Message>"` to the `git commit`
+
+> [!TIP]
+> Git comes with `git gui` which is an interactive tool handy for handling adding files, committing, pushing, and branching. If you prefer using a GUI it is recommended.
+
+### Pushing
+To push your commits to your `origin` remote on the branch you're currently using, inside the repository you run:
+```sh
+git push origin
+```
+`origin` is optional, if you wish to push to another remote with the branch you're using, you can run:
+```sh
+git push <remote>
+```
+with `<remote>` being the remote's name.
+
+To push your commits to a specific branch, you run:
+```sh
+git push origin <branch>
+```
+with `<branch>` being the `origin`'s branch's name.
+
+> [!TIP]
+> Git comes with `git gui` which is an interactive tool handy for handling adding files, committing, pushing, and branching. If you prefer using a GUI it is recommended.
+
+#### Force Pushing
+To force push, which is necessary when you modify the commit history of a branch like when [Rebasing](#Rebasing) or [Squashing](#Squashing), in the repository you run:
+```sh
+git push -f
+```
+All options specified in [Pushing](#Pushing) apply also to force pushing.
+
+> [!CAUTION]
+> Do not force push to a branch of a repository that other users are relying upon. This will cause merge conflicts for other users.
+
 ### Rebasing
 Rebasing is used when a branch is out of date from the master branch or of related branches.
 
@@ -75,6 +126,9 @@ than you can rebase, in this case to the master branch
 ```sh
 git rebase origin/master
 ```
+
+> [!NOTE]
+> After a rebase, if you are modifying a repository's commits, see [Force Pushing](#Force-Pushing).
 
 ### Squashing
 Squashing is shrinking down a list of commits into less commits, usually used for cleaner organization.
@@ -134,4 +188,5 @@ pick 24a0751 Update README.md for Archlinux users
 s 0e408c8 Add Window Override
 ```
 
-After a squash rebase, you may need to run `git push -f` to force push your changes to your branch.
+> [!NOTE]
+> After a squash, if you are modifying a repository's commits, see [Force Pushing](#Force-Pushing).
