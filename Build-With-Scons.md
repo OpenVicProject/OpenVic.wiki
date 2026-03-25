@@ -55,7 +55,7 @@
 <tr>
 <th width="100" align="left">Option</td>
 <th width="250">Values</td>
-<th width="175">Platform</td>
+<th width="185">Platform</td>
 <th width="1600" align="left">Description</td>
 </tr>
 
