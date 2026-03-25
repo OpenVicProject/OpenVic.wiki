@@ -16,7 +16,7 @@
 
 <tr name="scons-compiledb=yes-compiledb">
 <td><code>scons compiledb=yes compiledb</code></td>
-<td>Builds the project's compilation database without building the whole project, see <a href="#compiledb"><code>compiledb</code></a>.</td>
+<td>Builds the project's compilation database without building the whole project, recommended to run if you added, removed, or moved any source files, see <a href="#compiledb"><code>compiledb</code></a>.</td>
 </tr>
 
 <tr name="scons-compiledb=yes">
