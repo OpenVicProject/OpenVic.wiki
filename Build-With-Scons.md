@@ -97,8 +97,9 @@ The type of build the GDExtension is built for, <code>editor</code> is meant for
 <tr name="arch">
 <td><code>arch</code></td>
 <td>
-
-`universal`, `x86_32`, `x86_64`, `arm32`, `arm64`, `rv64`, `ppc32`, `ppc64`, `wasm32`
+<code>universal</code>, <code>x86_32</code>, <code>x86_64</code>,
+<code>arm32</code>, <code>arm64</code>, <code>rv64</code>,
+<code>ppc32</code>, <code>ppc64</code>, <code>wasm32</code>
 </td>
 <td align="center">All</td>
 <td>The type of architecture to build for.</td>
@@ -112,11 +113,11 @@ The type of build the GDExtension is built for, <code>editor</code> is meant for
 
 Link-Time Optimization:
 - `auto`:
-    - If Linux or `use_llvm=yes` or `use_mingw=yes` on Windows then becomes `full`
+    - If Linux or [`use_llvm=yes`](#use_llvm) or `use_mingw=yes` on Windows then becomes `full`
     - Else if Mac then becomes `none`
 
 - `none` - Disables Link-Time Optimization
-- `thin` - Only available if `use_llvm=yes`, see [ThinLTO](https://clang.llvm.org/docs/ThinLTO.html)
+- `thin` - Only available if [`use_llvm=yes`](#use_llvm), see [ThinLTO](https://clang.llvm.org/docs/ThinLTO.html)
 - `full` - Full Link-Time Optimization
 </td>
 </tr>
@@ -124,16 +125,17 @@ Link-Time Optimization:
 <tr name="optimize">
 <td><code>optimize</code></td>
 <td>
-
-`auto`, `none`, `custom`, `debug`, `speed`, `speed_trace`, `size`
+<code>auto</code>, <code>none</code>, <code>custom</code>,
+<code>debug</code>, <code>speed</code>, <code>speed_trace</code>,
+<code>size</code>
 </td>
 <td align="center">All</td>
 <td>
 
 Optimization level:
 - `auto`:
-    - If `dev_build=yes` then becomes `none`
-    - Else if `target` is `editor` or `template_debug` then becomes `speed_trace`
+    - If [`dev_build=yes`](#dev_build) then becomes `none`
+    - Else if [`target`](#target) is [`editor`](#target) or [`template_debug`](#target) then becomes `speed_trace`
     - Else becomes `speed`
 
 - `none` - Disables optimization, on MSVC builds with `/Od`, else builds with `-O0`
@@ -153,7 +155,7 @@ Optimization level:
 
 The level of memory hardening that should be used:
 - `auto`:
-    - If `dev_build=yes` then becomes `full`
+    - If [`dev_build=yes`](#dev_build) then becomes `full`
     - Else becomes `none`
 
 - `none` - Disables memory hardening
@@ -182,7 +184,7 @@ Whether to generate compilation DB (<code>compile_commands.json</code>) for exte
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">All</td>
 <td>
-Whether the build accounts for potential hot reloading of the GDExtension while Godot is running, only applicable for the <code>editor</code> target.
+Whether the build accounts for potential hot reloading of the GDExtension while Godot is running, only applicable for the <a href="#target"><code>editor</code></a> target.
 </td>
 </tr>
 
