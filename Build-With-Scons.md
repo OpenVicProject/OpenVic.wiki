@@ -11,7 +11,7 @@
 
 <tr name="scons">
 <td><code>scons</code></td>
-<td>Builds the project as an <a href="#target"><code>editor</code></a> target for the native platform with as many threads as cores minus 1. e.g. If you have 12 cores, it builds with 11 threads.</td>
+<td>Builds the project as an <a href="#target"><code>editor</code></a> target for the native platform with as many threads as cores minus 1, e.g. If you have 12 cores, it builds with 11 threads.</td>
 </tr>
 
 <tr name="scons-j-number">
