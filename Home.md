@@ -43,7 +43,7 @@
   <li><a href="./Victoria-2-Research">Victoria 2 Research</a></li>
   <li><a href="./Git-Guide">Git Guide</a></li>
   <li><a href="./Build-With-Scons">Build With Scons</a></li>
-  <li><a href="./Run-With-Godot>Run With Godot</a></li>
+  <li><a href="./Run-With-Godot">Run With Godot</a></li>
   <li><a href="https://docs.godotengine.org/"><img src="https://img.shields.io/badge/Godot-Documentation-Color?logo=godotengine&labelColor=1F1F1F&color=478CBF" height="22" align="middle"></a></li>
   <li><a href="https://github.com/OpenVicProject/OpenVic-Simulation"><img src="https://img.shields.io/badge/Github-OpenVic--Simulation-Color?logo=github&labelColor=1F1F1F&color=3B1919" height="22" align="middle"></a></li>
   <li><a href="https://github.com/OpenVicProject/OpenVic-Dataloader"><img src="https://img.shields.io/badge/Github-OpenVic--Dataloader-Color?logo=github&labelColor=1F1F1F&color=3B1919" height="22" align="middle"></a></li>
