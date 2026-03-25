@@ -73,6 +73,7 @@ The target platform to build the GDExtension for.
 All
 </td>
 <td>
+
 The type of build the GDExtension is built for, `editor` is meant for running in the editor, templates are meant for exporting with release and debug respectively.
 </td>
 </tr>
