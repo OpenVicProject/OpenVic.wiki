@@ -68,7 +68,7 @@
 <td><code>dev_build</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">All</td>
-<td>Whether to build debugger flags. e.g. Enables the use of breakpoints when a debugger active.</td>
+<td>Whether to build debugger flags. e.g. Enables the use of breakpoints when a debugger is active.</td>
 </tr>
 
 <tr name="debug_symbols">
