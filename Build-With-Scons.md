@@ -61,14 +61,14 @@
 
 <tr name="dev_build">
 <td><code>dev_build</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">All</td>
 <td>Whether to build debugger flags. e.g. Enables the use of breakpoints when a debugger is active.</td>
 </tr>
 
 <tr name="debug_symbols">
 <td><code>debug_symbols</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">All</td>
 <td>Whether to build debug symbols.</td>
 </tr>
@@ -77,12 +77,12 @@
 <td><code>platform</code></td>
 <td><code>linux</code>, <code>macos</code>, <code>windows</code></td>
 <td align="center">All</td>
-<td>The target platform to build the GDExtension for.</td>
+<td>The target platform to build the GDExtension for. Default value is the detected native platform.</td>
 </tr>
 
 <tr name="target">
 <td><code>target</code></td>
-<td><code>editor</code>, <code>template_release</code>, <code>template_debug</code></td>
+<td><code>editor</code> (default), <code>template_release</code>, <code>template_debug</code></td>
 <td align="center">All</td>
 <td>
 The type of build the GDExtension is built for, <code>editor</code> is meant for running in the Godot Editor, templates are meant for exporting with release and debug Godot templates respectively.
@@ -97,12 +97,12 @@ The type of build the GDExtension is built for, <code>editor</code> is meant for
 <code>ppc32</code>, <code>ppc64</code>, <code>wasm32</code>
 </td>
 <td align="center">All</td>
-<td>The type of architecture to build for.</td>
+<td>The type of architecture to build for. Default value depends on <a href="#platform"><code>platform</code></a>.</td>
 </tr>
 
 <tr name="lto">
 <td><code>lto</code></td>
-<td><code>none</code>, <code>auto</code>, <code>thin</code>, <code>full</code></td>
+<td><code>auto</code> (default), <code>none</code>, <code>thin</code>, <code>full</code></td>
 <td align="center">All</td>
 <td>
 
@@ -120,7 +120,7 @@ Link-Time Optimization:
 <tr name="optimize">
 <td><code>optimize</code></td>
 <td>
-<code>auto</code>, <code>none</code>, <code>custom</code>,
+<code>auto</code> (default), <code>none</code>, <code>custom</code>,
 <code>debug</code>, <code>speed</code>, <code>speed_trace</code>,
 <code>size</code>
 </td>
@@ -144,7 +144,7 @@ Optimization level:
 
 <tr name="harden_memory">
 <td><code>harden_memory</code></td>
-<td><code>auto</code>, <code>none</code>, <code>fast</code></td>
+<td><code>auto</code> (default), <code>none</code>, <code>fast</code></td>
 <td align="center">All</td>
 <td>
 
@@ -160,7 +160,7 @@ The level of memory hardening that should be used:
 
 <tr name="compiledb">
 <td><code>compiledb</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">All</td>
 <td>
 Whether to generate compilation DB (<code>compile_commands.json</code>) for external tools.
@@ -179,62 +179,62 @@ Whether to generate compilation DB (<code>compile_commands.json</code>) for exte
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">All</td>
 <td>
-Whether the build accounts for potential hot reloading of the GDExtension while Godot is running, only applicable for the <a href="#target"><code>editor</code></a> target.
+Whether the build accounts for potential hot reloading of the GDExtension while Godot is running. Defaults to <code>no</code> if <a href="#target"><code>target</code></a> is <a href="#target"><code>template_release</code></a>, else defaults to <code>yes</code>.
 </td>
 </tr>
 
 <tr name="use_ubsan">
 <td><code>use_ubsan</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">Linux, Mac</td>
 <td>Whether the project is built with Undefined Behavior Sanitizer.</td>
 </tr>
 
 <tr name="use_asan">
 <td><code>use_asan</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">All</td>
 <td>Whether the project is built with Address Sanitizer.</td>
 </tr>
 
 <tr name="use_tsan">
 <td><code>use_tsan</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">Linux, Mac</td>
 <td>Whether the project is built with Thread Sanitizer.</td>
 </tr>
 
 <tr name="use_msan">
 <td><code>use_msan</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">Linux</td>
 <td>Whether the project is built with Memory Sanitizer.</td>
 </tr>
 
 <tr name="use_lsan">
 <td><code>use_lsan</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">Linux</td>
 <td>Whether the project is built with Leak Sanitizer.</td>
 </tr>
 
 <tr name="use_llvm">
 <td><code>use_llvm</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">Linux, Windows</td>
 <td>Whether the project is built using LLVM or not.</td>
 </tr>
 
 <tr name="use_static_cpp">
 <td><code>use_static_cpp</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">Linux, Windows</td>
 <td>Whether the project is built linking the C++ standard library statically.</td>
 </tr>
 
 <tr name="verbose">
 <td><code>verbose</code></td>
-<td><code>yes</code>, <code>no</code></td>
+<td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">All</td>
 <td>Whether the project is built with verbose build output.</td>
 </tr>
