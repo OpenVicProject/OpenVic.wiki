@@ -36,12 +36,12 @@
 
 <tr name="scons-target=template_release">
 <td><code>scons target=template_release</code></td>
-<td>Builds the project as a <a href="#target"><code>template_release</code></a> target, ready for release export in Godot. This does not build for running in the editor.</td>
+<td>Builds the project as a <a href="#target"><code>template_release</code></a> target, ready for release export in Godot. This does not build for running in the Godot Editor.</td>
 </tr>
 
 <tr name="scons-target=template_debug">
 <td><code>scons target=template_debug</code></td>
-<td>Builds the project as a <a href="#target"><code>template_debug</code></a> target, ready for debug export in Godot. This does not build for running in the editor.</td>
+<td>Builds the project as a <a href="#target"><code>template_debug</code></a> target, ready for debug export in Godot. This does not build for running in the Godot Editor.</td>
 </tr>
 
 <tr name="scons--help">
