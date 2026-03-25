@@ -31,7 +31,7 @@
 
 <tr name="scons-dev_build=yes">
 <td><code>scons dev_build=yes</code></td>
-<td>Builds the project's as an <a href="#target"><code>editor</code></a> target for the native platform with debugger support, see <a href="dev_build"><code>dev_build</code></a>.</td>
+<td>Builds the project's as an <a href="#target"><code>editor</code></a> target for the native platform with debugger support, see <a href="#dev_build"><code>dev_build</code></a>.</td>
 </tr>
 
 <tr name="scons--c">
