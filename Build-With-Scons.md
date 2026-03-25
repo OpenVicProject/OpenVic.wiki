@@ -165,7 +165,7 @@ All
 The level of memory hardening that should be used:
 - `auto`:
     - If `dev_build=yes` then becomes `full`
-    - Else becomes `none
+    - Else becomes `none`
 
 - `none` - Disables memory hardening
 - `fast` - Enables a set of performant options for memory hardening, e.g. out-of-bounds memory access will crash for standard library classes
