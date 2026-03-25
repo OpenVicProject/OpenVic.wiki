@@ -1,13 +1,57 @@
 ### Quick Commands
+
+> [!NOTE]
+> Run commands in the project's root directory.
+
 <table>
 <tr>
-<th width="500">Command</td>
+<th width="500" align="left">Command</td>
 <th width="2000" align="left">Description</td>
 </tr>
 
-<tr>
-<td><code>scons </code></td>
-<td></td>
+<tr name="scons">
+<td><code>scons</code></td>
+<td>Builds the project as an <a href="#target"><code>editor</code></a> target for the native platform with as many threads as cores minus 1. e.g. If you have 12 cores, it builds with 11 threads.</td>
+</tr>
+
+<tr name="scons-j-number">
+<td><code>scons -j&lt;number&gt;</code></td>
+<td>Builds the project as an <a href="#target"><code>editor</code></a> target for the native platform with <code>number</code> of threads.</td>
+</tr>
+
+<tr name="scons-compiledb=yes compiledb">
+<td><code>scons compiledb=yes compiledb</code></td>
+<td>Builds the project's compilation database without building the whole project, see <a href="#compiledb"><code>compiledb</code></a>.</td>
+</tr>
+
+<tr name="scons-compiledb=yes">
+<td><code>scons compiledb=yes</code></td>
+<td>Builds the project's compilation database alongside building the whole project as an <a href="#target"><code>editor</code></a> target for the native platform, see <a href="#compiledb"><code>compiledb</code></a>.</td>
+</tr>
+
+<tr name="scons-dev_build=yes">
+<td><code>scons dev_build=yes</code></td>
+<td>Builds the project's as an <a href="#target"><code>editor</code></a> target for the native platform with debugger support, see <a href="dev_build"><code>dev_build</code></a>.</td>
+</tr>
+
+<tr name="scons--c">
+<td><code>scons -c</code></td>
+<td>Cleans/Deletes the project's build files.</td>
+</tr>
+
+<tr name="scons-target=template_release">
+<td><code>scons target=template_release</code></td>
+<td>Builds the project with as a <a href="#target"><code>release_template</code></a> target, ready for release export in Godot. This does not build for running in the editor.</td>
+</tr>
+
+<tr name="scons-target=template_debug">
+<td><code>scons target=template_debug</code></td>
+<td>Builds the project with as a <a href="#target"><code>debug_template</code></a> target, ready for debug export in Godot. This does not build for running in the editor.</td>
+</tr>
+
+<tr name="scons--help">
+<td><code>scons --help</code></td>
+<td>Lists out all build options, may include options inaccessible at root found in submodules.</td>
 </tr>
 </table>
 
