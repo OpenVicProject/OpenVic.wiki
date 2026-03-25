@@ -136,9 +136,9 @@ Optimization level:
 - `none` - Disables optimization, on MSVC builds with `/Od`, else builds with `-O0`
 - `custom`
 - `debug` - On MSVC builds with `/Od`, else builds with `-Od`
-- `speed` - On MSVC builds with `/O2`and links with `/OPT:REF`, else builds with `-O3`
-- `speed_trace` - On MSVC builds with `/O2`and links with `/OPT:REF` and `/OPT:NOICF`, else builds with `-O2`
-- `size` - On MSVC builds with `/O1`and links with `/OPT:REF` and `/OPT:NOICF`, else builds with `-Os`
+- `speed` - On MSVC builds with `/O2` and links with `/OPT:REF`, else builds with `-O3`
+- `speed_trace` - On MSVC builds with `/O2` and links with `/OPT:REF` and `/OPT:NOICF`, else builds with `-O2`
+- `size` - On MSVC builds with `/O1` and links with `/OPT:REF` and `/OPT:NOICF`, else builds with `-Os`
 </td>
 </tr>
 
