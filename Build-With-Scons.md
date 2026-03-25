@@ -14,11 +14,6 @@
 <td>Builds the project as an <a href="#target"><code>editor</code></a> target for the native platform with as many threads as cores minus 1, e.g. If you have 12 cores, it builds with 11 threads.</td>
 </tr>
 
-<tr name="scons-j-number">
-<td><code>scons -j&lt;number&gt;</code></td>
-<td>Builds the project as an <a href="#target"><code>editor</code></a> target for the native platform with <code>number</code> of threads.</td>
-</tr>
-
 <tr name="scons-compiledb=yes-compiledb">
 <td><code>scons compiledb=yes compiledb</code></td>
 <td>Builds the project's compilation database without building the whole project, see <a href="#compiledb"><code>compiledb</code></a>.</td>
@@ -90,7 +85,7 @@
 <td><code>editor</code>, <code>template_release</code>, <code>template_debug</code></td>
 <td align="center">All</td>
 <td>
-The type of build the GDExtension is built for, <code>editor</code> is meant for running in the editor, templates are meant for exporting with release and debug respectively.
+The type of build the GDExtension is built for, <code>editor</code> is meant for running in the Godot Editor, templates are meant for exporting with release and debug Godot templates respectively.
 </td>
 </tr>
 
@@ -155,7 +150,7 @@ Optimization level:
 
 The level of memory hardening that should be used:
 - `auto`:
-    - If [`dev_build=yes`](#dev_build) then becomes `full`
+    - If [`dev_build=yes`](#dev_build) then becomes `fast`
     - Else becomes `none`
 
 - `none` - Disables memory hardening
