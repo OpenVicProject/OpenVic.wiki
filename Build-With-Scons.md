@@ -1,3 +1,16 @@
+### Quick Commands
+<table>
+<tr>
+<th width="500">Command</td>
+<th width="2000" align="left">Description</td>
+</tr>
+
+<tr>
+<td><code>scons </code></td>
+<td></td>
+</tr>
+</table>
+
 ### Build Options
 <table>
 <tr>
@@ -8,105 +21,49 @@
 </tr>
 
 <tr>
-<td>
+<td><code>dev_build</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">All</td>
+<td>Whether to build debugger flags. e.g. Enables the use of breakpoints when a debugger active.</td>
+</tr>
 
-`dev_build`
-</td>
-<td>
+<tr>
+<td><code>debug_symbols</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">All</td>
+<td>Whether to build debug symbols.</td>
+</tr>
 
-`yes`, `no`
-</td>
-<td>
-All
-</td>
-<td>
+<tr>
+<td><code>platform</code></td>
+<td><code>linux</code>, <code>macos</code>, <code>windows</code></td>
+<td align="center">All</td>
+<td>The target platform to build the GDExtension for.</td>
+</tr>
 
-Whether to build debugger flags. e.g. Enables the use of breakpoints when a debugger active.
+<tr>
+<td><code>target</code></td>
+<td><code>editor</code>, <code>template_release</code>, <code>template_debug</code></td>
+<td align="center">All</td>
+<td>
+The type of build the GDExtension is built for, <code>editor</code> is meant for running in the editor, templates are meant for exporting with release and debug respectively.
 </td>
 </tr>
 
 <tr>
-<td>
-
-`debug_symbols`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-All
-</td>
-<td>
-
-Whether to build debug symbols.
-</td>
-</tr>
-
-<tr>
-<td>
-
-`platform`
-</td>
-<td>
-
-`linux`, `macos`, `windows`
-</td>
-<td>
-All
-</td>
-<td>
-The target platform to build the GDExtension for.
-</td>
-</tr>
-
-<tr>
-<td>
-
-`target`
-</td>
-<td>
-
-`editor`, `template_release`, `template_debug`
-</td>
-<td>
-All
-</td>
-<td>
-
-The type of build the GDExtension is built for, `editor` is meant for running in the editor, templates are meant for exporting with release and debug respectively.
-</td>
-</tr>
-
-<tr>
-<td>
-
-`arch`
-</td>
+<td><code>arch</code></td>
 <td>
 
 `universal`, `x86_32`, `x86_64`, `arm32`, `arm64`, `rv64`, `ppc32`, `ppc64`, `wasm32`
 </td>
-<td>
-All
-</td>
-<td>
-The type of architecture to build for.
-</td>
+<td align="center">All</td>
+<td>The type of architecture to build for.</td>
 </tr>
 
 <tr>
-<td>
-
-`lto`
-</td>
-<td>
-
-`none`, `auto`, `thin`, `full`
-</td>
-<td>
-All
-</td>
+<td><code>lto</code></td>
+<td><code>none</code>, <code>auto</code>, <code>thin</code>, <code>full</code></td>
+<td align="center">All</td>
 <td>
 
 Link-Time Optimization:
@@ -121,17 +78,12 @@ Link-Time Optimization:
 </tr>
 
 <tr>
-<td>
-
-`optimize`
-</td>
+<td><code>optimize</code></td>
 <td>
 
 `auto`, `none`, `custom`, `debug`, `speed`, `speed_trace`, `size`
 </td>
-<td>
-All
-</td>
+<td align="center">All</td>
 <td>
 
 Optimization level:
@@ -150,17 +102,9 @@ Optimization level:
 </tr>
 
 <tr>
-<td>
-
-`harden_memory`
-</td>
-<td>
-
-`auto`, `none`, `fast`
-</td>
-<td>
-All
-</td>
+<td><code>harden_memory</code></td>
+<td><code>auto</code>, <code>none</code>, <code>fast</code></td>
+<td align="center">All</td>
 <td>
 
 The level of memory hardening that should be used:
@@ -174,189 +118,83 @@ The level of memory hardening that should be used:
 </tr>
 
 <tr>
+<td><code>compiledb</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">All</td>
 <td>
-
-`compiledb`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-All
-</td>
-<td>
-
-Whether to generate compilation DB (`compile_commands.json`) for external tools.
+Whether to generate compilation DB (<code>compile_commands.json</code>) for external tools.
 </td>
 </tr>
 
 <tr>
-<td>
-
-`compiledb_file`
-</td>
+<td><code>compiledb_file</code></td>
 <td></td>
-<td>
-All
-</td>
-<td>
+<td align="center">All</td>
+<td>Path to a custom <code>compile_commands.json</code> file.</td>
+</tr>
 
-Path to a custom `compile_commands.json` file.
+<tr>
+<td><code>use_hot_reload</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">All</td>
+<td>
+Whether the build accounts for potential hot reloading of the GDExtension while Godot is running, only applicable for the <code>editor</code> target.
 </td>
 </tr>
 
 <tr>
-<td>
-
-`use_hot_reload`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-All
-</td>
-<td>
-
-Whether the build accounts for potential hot reloading of the GDExtension while Godot is running, only applicable for the `editor` target.
-</td>
+<td><code>use_ubsan</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">Linux, Mac</td>
+<td>Whether the project is built with Undefined Behavior Sanitizer.</td>
 </tr>
 
 <tr>
-<td>
-
-`use_ubsan`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-Linux, Mac
-</td>
-<td>
-Whether the project is built with Undefined Behavior Sanitizer.
-</td>
+<td><code>use_asan</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">All</td>
+<td>Whether the project is built with Address Sanitizer.</td>
 </tr>
 
 <tr>
-<td>
-
-`use_asan`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-All
-</td>
-<td>
-Whether the project is built with Address Sanitizer.
-</td>
+<td><code>use_tsan</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">Linux, Mac</td>
+<td>Whether the project is built with Thread Sanitizer.</td>
 </tr>
 
 <tr>
-<td>
-
-`use_tsan`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-Linux, Mac
-</td>
-<td>
-Whether the project is built with Thread Sanitizer.
-</td>
+<td><code>use_msan</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">Linux</td>
+<td>Whether the project is built with Memory Sanitizer.</td>
 </tr>
 
 <tr>
-<td>
-
-`use_msan`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-Linux
-</td>
-<td>
-Whether the project is built with Memory Sanitizer.
-</td>
+<td><code>use_lsan</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">Linux</td>
+<td>Whether the project is built with Leak Sanitizer.</td>
 </tr>
 
 <tr>
-<td>
-
-`use_lsan`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-Linux
-</td>
-<td>
-Whether the project is built with Leak Sanitizer.
-</td>
+<td><code>use_llvm</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">Linux, Windows</td>
+<td>Whether the project is built using LLVM or not.</td>
 </tr>
 
 <tr>
-<td>
-
-`use_llvm`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-Linux, Windows
-</td>
-<td>
-Whether the project is built using LLVM or not.
-</td>
+<td><code>use_static_cpp</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">Linux, Windows</td>
+<td>Whether the project is built linking the C++ standard library statically.</td>
 </tr>
 
 <tr>
-<td>
-
-`use_static_cpp`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-Linux, Windows
-</td>
-<td>
-Whether the project is built linking the C++ standard library statically.
-</td>
-</tr>
-
-<tr>
-<td>
-
-`verbose`
-</td>
-<td>
-
-`yes`, `no`
-</td>
-<td>
-All
-</td>
-<td>
-Whether the project is built with verbose build output.
-</td>
+<td><code>verbose</code></td>
+<td><code>yes</code>, <code>no</code></td>
+<td align="center">All</td>
+<td>Whether the project is built with verbose build output.</td>
 </tr>
 </table>
