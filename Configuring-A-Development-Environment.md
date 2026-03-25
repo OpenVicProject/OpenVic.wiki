@@ -2,7 +2,7 @@
 
 #### Creating Build Task
 1. Make sure the C/C++ extension is installed. You can find instructions in the [official documentation](https://code.visualstudio.com/docs/languages/cpp). Alternatively, [clangd](https://open-vsx.org/extension/llvm-vs-code-extensions/vscode-clangd) can be used instead.
-    - When using the clangd extension, run `scons compiledb=yes compiledb`.
+    - When using the clangd extension, run [`scons compiledb=yes compiledb`](Build-With-Scons#scons-compiledb=yes-compiledb).
 1. From the Visual Studio Code's main screen open the OpenVic root folder with **File > Open Folder....**
 1. Press `Ctrl + Shift + P` to open the command prompt window and enter Configure Task.
 1. Select the **Create tasks.json file from template** option.
