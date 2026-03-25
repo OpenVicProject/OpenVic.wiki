@@ -12,7 +12,7 @@
    scons
    ```
 >[!NOTE]
-> To run OpenVic see [Running With Godot](Running-With-Godot).
+> To run OpenVic see [Run With Godot](Run-With-Godot).
 
 ### Project Contribution Reference
 - [Code Conventions](Project-Code-Conventions) - Common conventions, standards, styling, rules, and policies within the project source files.
