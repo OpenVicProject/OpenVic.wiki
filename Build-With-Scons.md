@@ -97,7 +97,7 @@ The type of build the GDExtension is built for, <code>editor</code> is needed to
 <code>ppc32</code>, <code>ppc64</code>, <code>wasm32</code>
 </td>
 <td align="center">All</td>
-<td>The type of architecture to build for. Default value depends on <a href="#platform"><code>platform</code></a>.</td>
+<td>The type of architecture to build for. Default value depends on <a href="#platform"><code>platform</code></a> and native archiecture.</td>
 </tr>
 
 <tr name="lto">
