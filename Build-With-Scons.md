@@ -19,7 +19,7 @@
 <td>Builds the project as an <a href="#target"><code>editor</code></a> target for the native platform with <code>number</code> of threads.</td>
 </tr>
 
-<tr name="scons-compiledb=yes compiledb">
+<tr name="scons-compiledb=yes-compiledb">
 <td><code>scons compiledb=yes compiledb</code></td>
 <td>Builds the project's compilation database without building the whole project, see <a href="#compiledb"><code>compiledb</code></a>.</td>
 </tr>
