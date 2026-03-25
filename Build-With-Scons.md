@@ -1,10 +1,10 @@
 ### Build Options
 <table>
 <tr>
-<th width="300" align="left">Option</td>
-<th width="400">Values</td>
-<th width="200">Platform</td>
-<th width="1200" align="left">Description</td>
+<th width="100" align="left">Option</td>
+<th width="250">Values</td>
+<th width="175">Platform</td>
+<th width="1600" align="left">Description</td>
 </tr>
 
 <tr>
