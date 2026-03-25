@@ -52,7 +52,7 @@ To run and debug the project you need to create a new configuration in the `laun
         "cwd": "${workspaceFolder}\\game",
         "environment": [],
         "console": "internalConsole",
-        "preLaunchTask": "build"
+        "preLaunchTask": "dev_build"
     }
     ```
     </details>
@@ -84,7 +84,7 @@ To run and debug the project you need to create a new configuration in the `laun
             "ignoreFailures": true
             }
         ],
-        "preLaunchTask": "build"
+        "preLaunchTask": "dev_build"
     }
     ```
     </details>
@@ -108,7 +108,7 @@ To run and debug the project you need to create a new configuration in the `laun
         "cwd": "${workspaceFolder}/game",
         "environment": [],
         "externalConsole": false,
-        "preLaunchTask": "build"
+        "preLaunchTask": "dev_build"
     }
     ```
     </details>
