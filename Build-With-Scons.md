@@ -218,6 +218,7 @@ Path to a custom `compile_commands.json` file.
 All
 </td>
 <td>
+
 Whether the build accounts for potential hot reloading of the GDExtension while Godot is running, only applicable for the `editor` target.
 </td>
 </tr>
