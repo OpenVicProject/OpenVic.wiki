@@ -21,7 +21,7 @@ All
 </td>
 <td>
 
-Whether to build debugger flags. e.g. Enables the use of breakpoint with a debugger active.
+Whether to build debugger flags. e.g. Enables the use of breakpoints when a debugger active.
 </td>
 </tr>
 
