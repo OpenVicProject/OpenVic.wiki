@@ -31,7 +31,7 @@
 
 <tr name="scons-dev_build=yes">
 <td><code>scons dev_build=yes</code></td>
-<td>Builds the project's as an <a href="#target"><code>editor</code></a> target for the native platform with debugger support, see <a href="#dev_build"><code>dev_build</code></a>.</td>
+<td>Builds the project as an <a href="#target"><code>editor</code></a> target for the native platform with debugger support, see <a href="#dev_build"><code>dev_build</code></a>.</td>
 </tr>
 
 <tr name="scons--c">
@@ -41,12 +41,12 @@
 
 <tr name="scons-target=template_release">
 <td><code>scons target=template_release</code></td>
-<td>Builds the project with as a <a href="#target"><code>release_template</code></a> target, ready for release export in Godot. This does not build for running in the editor.</td>
+<td>Builds the project as a <a href="#target"><code>template_release</code></a> target, ready for release export in Godot. This does not build for running in the editor.</td>
 </tr>
 
 <tr name="scons-target=template_debug">
 <td><code>scons target=template_debug</code></td>
-<td>Builds the project with as a <a href="#target"><code>debug_template</code></a> target, ready for debug export in Godot. This does not build for running in the editor.</td>
+<td>Builds the project as a <a href="#target"><code>template_debug</code></a> target, ready for debug export in Godot. This does not build for running in the editor.</td>
 </tr>
 
 <tr name="scons--help">
