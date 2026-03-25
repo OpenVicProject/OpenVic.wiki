@@ -163,7 +163,7 @@ The level of memory hardening that should be used:
 <td><code>yes</code>, <code>no</code> (default)</td>
 <td align="center">All</td>
 <td>
-Whether to generate compilation DB (<code>compile_commands.json</code>) for external tools. See <a href="https://clangd.llvm.org/design/compile-commands">clangd Compile Commands</a> and <a href="https://clang.llvm.org/docs/JSONCompilationDatabase.html">JSON Compilation Database Format Specification</a> for details.
+Whether to generate compilation DB (<code>compile_commands.json</code>) for external tools. See <a href="https://clangd.llvm.org/design/compile-commands">clangd's Compile Commands</a> and <a href="https://clang.llvm.org/docs/JSONCompilationDatabase.html">Clang's JSON Compilation Database Format Specification</a> for details.
 </td>
 </tr>
 
