@@ -109,7 +109,7 @@ The type of build the GDExtension is built for, <code>editor</code> is needed to
 Link-Time Optimization:
 - `auto`:
     - If Linux or [`use_llvm=yes`](#use_llvm) or `use_mingw=yes` on Windows then becomes `full`
-    - Else if Mac then becomes `none`
+    - Else becomes `none`
 
 - `none` - Disables Link-Time Optimization
 - `thin` - Only available if [`use_llvm=yes`](#use_llvm), see [ThinLTO](https://clang.llvm.org/docs/ThinLTO.html)
