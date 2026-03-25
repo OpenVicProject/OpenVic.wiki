@@ -23,7 +23,7 @@
       "problemMatcher": "$msCompile"
     }
     ```
-Arguments can be different based on your own setup and needs. See [Build With Scons](Build-With-Scons) for a full list of arguments.
+Arguments can be different based on your own setup and needs. See [Build With Scons](Build-With-Scons#build-options) for a full list of arguments.
 
 #### Debugging the GDExtension
 To run and debug the project you need to create a new configuration in the `launch.json` file.
