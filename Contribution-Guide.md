@@ -6,7 +6,7 @@
    git clone --recursive https://github.com/OpenVicProject/OpenVic.git
    ```
 1. [Configure your Development Environment](Configuring-A-Development-Environment)
-1. [Build with SCons](Build-With-Scons):
+1. [Build With SCons](Build-With-Scons):
 
    ```sh
    scons
