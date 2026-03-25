@@ -20,28 +20,28 @@
 <th width="1600" align="left">Description</td>
 </tr>
 
-<tr>
+<tr name="dev_build">
 <td><code>dev_build</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">All</td>
 <td>Whether to build debugger flags. e.g. Enables the use of breakpoints when a debugger active.</td>
 </tr>
 
-<tr>
+<tr name="debug_symbols">
 <td><code>debug_symbols</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">All</td>
 <td>Whether to build debug symbols.</td>
 </tr>
 
-<tr>
+<tr name="platform">
 <td><code>platform</code></td>
 <td><code>linux</code>, <code>macos</code>, <code>windows</code></td>
 <td align="center">All</td>
 <td>The target platform to build the GDExtension for.</td>
 </tr>
 
-<tr>
+<tr name="target">
 <td><code>target</code></td>
 <td><code>editor</code>, <code>template_release</code>, <code>template_debug</code></td>
 <td align="center">All</td>
@@ -50,7 +50,7 @@ The type of build the GDExtension is built for, <code>editor</code> is meant for
 </td>
 </tr>
 
-<tr>
+<tr name="arch">
 <td><code>arch</code></td>
 <td>
 
@@ -60,7 +60,7 @@ The type of build the GDExtension is built for, <code>editor</code> is meant for
 <td>The type of architecture to build for.</td>
 </tr>
 
-<tr>
+<tr name="lto">
 <td><code>lto</code></td>
 <td><code>none</code>, <code>auto</code>, <code>thin</code>, <code>full</code></td>
 <td align="center">All</td>
@@ -77,7 +77,7 @@ Link-Time Optimization:
 </td>
 </tr>
 
-<tr>
+<tr name="optimize">
 <td><code>optimize</code></td>
 <td>
 
@@ -101,7 +101,7 @@ Optimization level:
 </td>
 </tr>
 
-<tr>
+<tr name="harden_memory">
 <td><code>harden_memory</code></td>
 <td><code>auto</code>, <code>none</code>, <code>fast</code></td>
 <td align="center">All</td>
@@ -117,7 +117,7 @@ The level of memory hardening that should be used:
 </td>
 </tr>
 
-<tr>
+<tr name="compiledb">
 <td><code>compiledb</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">All</td>
@@ -126,14 +126,14 @@ Whether to generate compilation DB (<code>compile_commands.json</code>) for exte
 </td>
 </tr>
 
-<tr>
+<tr name="compiledb_file">
 <td><code>compiledb_file</code></td>
 <td></td>
 <td align="center">All</td>
 <td>Path to a custom <code>compile_commands.json</code> file.</td>
 </tr>
 
-<tr>
+<tr name="use_hot_reload">
 <td><code>use_hot_reload</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">All</td>
@@ -142,56 +142,56 @@ Whether the build accounts for potential hot reloading of the GDExtension while 
 </td>
 </tr>
 
-<tr>
+<tr name="use_ubsan">
 <td><code>use_ubsan</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">Linux, Mac</td>
 <td>Whether the project is built with Undefined Behavior Sanitizer.</td>
 </tr>
 
-<tr>
+<tr name="use_asan">
 <td><code>use_asan</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">All</td>
 <td>Whether the project is built with Address Sanitizer.</td>
 </tr>
 
-<tr>
+<tr name="use_tsan">
 <td><code>use_tsan</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">Linux, Mac</td>
 <td>Whether the project is built with Thread Sanitizer.</td>
 </tr>
 
-<tr>
+<tr name="use_msan">
 <td><code>use_msan</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">Linux</td>
 <td>Whether the project is built with Memory Sanitizer.</td>
 </tr>
 
-<tr>
+<tr name="use_lsan">
 <td><code>use_lsan</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">Linux</td>
 <td>Whether the project is built with Leak Sanitizer.</td>
 </tr>
 
-<tr>
+<tr name="use_llvm">
 <td><code>use_llvm</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">Linux, Windows</td>
 <td>Whether the project is built using LLVM or not.</td>
 </tr>
 
-<tr>
+<tr name="use_static_cpp">
 <td><code>use_static_cpp</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">Linux, Windows</td>
 <td>Whether the project is built linking the C++ standard library statically.</td>
 </tr>
 
-<tr>
+<tr name="verbose">
 <td><code>verbose</code></td>
 <td><code>yes</code>, <code>no</code></td>
 <td align="center">All</td>
