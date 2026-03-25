@@ -85,7 +85,7 @@
 <td><code>editor</code> (default), <code>template_release</code>, <code>template_debug</code></td>
 <td align="center">All</td>
 <td>
-The type of build the GDExtension is built for, <code>editor</code> is needed to run the project from the Godot Editor meaning any case that you have not exported the game. Template <code>target</code>s are meant only for exporting with release and debug Godot templates respectively.
+The type of build the GDExtension is built for, <code>editor</code> is needed to run the project from the Godot Editor meaning any case that you have not exported the game, see <a href="Run-With-Godot">Run With Godot</a>. Template <code>target</code>s are meant only for exporting with release and debug Godot templates respectively. 
 </td>
 </tr>
 
