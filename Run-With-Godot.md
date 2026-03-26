@@ -48,12 +48,12 @@
 
 <tr name="audio-driver">
 <td><code>--audio-driver &lt;driver&gt;</code></td>
-<td></td>
+<td>Audio driver. Use <a href="#godot-help"><code>--help</code></a> first to display the list of available drivers.</td>
 </tr>
 
 <tr name="display-driver">
 <td><code>--display-driver &lt;driver&gt;</code></td>
-<td></td>
+<td>Display driver (and rendering driver). Use <a href="#godot-help"><code>--help</code></a> first to display the list of available drivers.</td>
 </tr>
 
 <tr name="audio-output-latency">
@@ -64,12 +64,12 @@ Lower values make sound playback more reactive but increase CPU usage, and may r
 
 <tr name="rendering-method">
 <td><code>--rendering-method &lt;renderer&gt;</code></td>
-<td></td>
+<td>Renderer name. Requires driver support.</td>
 </tr>
 
 <tr name="rendering-driver">
 <td><code>--rendering-driver &lt;driver&gt;</code></td>
-<td></td>
+<td>Rendering driver (depends on display driver). Use <a href="#godot-help"><code>--help</code></a> first to display the list of available drivers.</td>
 </tr>
 
 <tr name="log-file">
