@@ -82,7 +82,7 @@ Lower values make sound playback more reactive but increase CPU usage, and may r
 <td><code>--write-movie &lt;file&gt;</code></td>
 <td>Write a video to the specified path (usually with .avi or .png extension).<br>
 <a href="#fixed-fps"><code>--fixed-fps</code></a> is forced when enabled, but it can be used to change movie FPS.<br>
-<a href="#disable-vsync"><code>--disable-vsync</code> can speed up movie writing but makes interaction more difficult.<br>
+<a href="#disable-vsync"><code>--disable-vsync</code></a> can speed up movie writing but makes interaction more difficult.<br>
 <a href="https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html#command-line-reference"><code>--quit-after</code></a> can be used to specify the number of frames to write.</td>
 </tr>
 
