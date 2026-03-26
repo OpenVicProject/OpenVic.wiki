@@ -234,4 +234,4 @@ Enables additional memory tracking (see class reference for <code>RenderingDevic
 </table>
 
 > [!NOTE]
-> For a full list of Godot arguments see [Godot's Command Line Reference](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html#command-line-reference)
+> For a full list of Godot arguments see [Godot's Command Line Reference](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html#command-line-reference).
