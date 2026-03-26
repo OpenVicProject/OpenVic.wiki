@@ -1,6 +1,6 @@
 ### Game Arguments
 > [!NOTE]
-> To run specifically for the game instead of Godot as a whole, run the arguments with `godot &#8209;&#8209;`. 
+> To run specifically for the game instead of Godot as a whole, run the arguments with <code>godot &#8209;&#8209;</code>. 
 
 <table>
 <tr>
