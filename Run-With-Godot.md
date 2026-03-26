@@ -9,7 +9,7 @@
 </tr>
 
 <tr name="game-debug">
-<td><code>--game-debug</code>,<br><code>--debug-mode</code>, <code>--debug</code>, <code>-d</code></td>
+<td><p><code>--game-debug</code>, <code>--debug-mode</code>, <code>--debug</code>, <code>-d</code></p></td>
 <td>Starts the game in debug mode.</td>
 </tr>
 
