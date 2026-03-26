@@ -1,6 +1,6 @@
 ### Game Arguments
 > [!NOTE]
-> To run specifically for the game instead of Godot as a whole, run the arguments with <code>godot &#8209;&#8209;</code>. 
+> To run specifically for the game instead of Godot as a whole, run the arguments with `godot &#8209;&#8209;`. 
 
 <table>
 <tr>
@@ -14,12 +14,12 @@
 </tr>
 
 <tr name="base-path">
-<td><code>&#8209;&#8209;base-path&nbsp;[path]</code>, <code>&#8209;b&nbsp;[path]</code></td>
+<td><code>&#8209;&#8209;base&#8209;path&nbsp;[path]</code>, <code>&#8209;b&nbsp;[path]</code></td>
 <td>Load Victoria 2 assets from a specific path.</td>
 </tr>
 
 <tr name="search-path">
-<td><code>&#8209;&#8209;search-path&nbsp;[path]</code>, <code>&#8209;s&nbsp;[path]</code></td>
+<td><code>&#8209;&#8209;search&#8209;path&nbsp;[path]</code>, <code>&#8209;s&nbsp;[path]</code></td>
 <td>Search for Victoria 2 assets at a specific path.</td>
 </tr>
 
@@ -47,47 +47,47 @@
 </tr>
 
 <tr name="audio-driver">
-<td><code>&#8209;&#8209;audio-driver&nbsp;&lt;driver&gt;</code></td>
+<td><code>&#8209;&#8209;audio&#8209;driver&nbsp;&lt;driver&gt;</code></td>
 <td>Audio driver. Use <a href="#godot-help"><code>&#8209;&#8209;help</code></a> first to display the list of available drivers.</td>
 </tr>
 
 <tr name="display-driver">
-<td><code>&#8209;&#8209;display-driver&nbsp;&lt;driver&gt;</code></td>
+<td><code>&#8209;&#8209;display&#8209;driver&nbsp;&lt;driver&gt;</code></td>
 <td>Display driver (and rendering driver). Use <a href="#godot-help"><code>&#8209;&#8209;help</code></a> first to display the list of available drivers.</td>
 </tr>
 
 <tr name="audio-output-latency">
-<td><code>&#8209;&#8209;audio-output-latency&nbsp;&lt;ms&gt;</code></td>
+<td><code>&#8209;&#8209;audio&#8209;output&#8209;latency&nbsp;&lt;ms&gt;</code></td>
 <td>Override audio output latency in milliseconds (default is 15 ms).<br>
 Lower values make sound playback more reactive but increase CPU usage, and may result in audio cracking if the CPU can't keep up.</td>
 </tr>
 
 <tr name="rendering-method">
-<td><code>&#8209;&#8209;rendering-method&nbsp;&lt;renderer&gt;</code></td>
+<td><code>&#8209;&#8209;rendering&#8209;method&nbsp;&lt;renderer&gt;</code></td>
 <td>Renderer name. Requires driver support.</td>
 </tr>
 
 <tr name="rendering-driver">
-<td><code>&#8209;&#8209;rendering-driver&nbsp;&lt;driver&gt;</code></td>
+<td><code>&#8209;&#8209;rendering&#8209;driver&nbsp;&lt;driver&gt;</code></td>
 <td>Rendering driver (depends on display driver). Use <a href="#godot-help"><code>&#8209;&#8209;help</code></a> first to display the list of available drivers.</td>
 </tr>
 
 <tr name="log-file">
-<td><code>&#8209;&#8209;log-file&nbsp;&lt;file&gt;</code></td>
+<td><code>&#8209;&#8209;log&#8209;file&nbsp;&lt;file&gt;</code></td>
 <td>Write output/error log to the specified path instead of the default location defined by the project.<br>
 <code>&lt;file&gt;</code> path should be absolute or relative to the project directory.</td>
 </tr>
 
 <tr name="write-movie">
-<td><code>&#8209;&#8209;write-movie&nbsp;&lt;file&gt;</code></td>
+<td><code>&#8209;&#8209;write&#8209;movie&nbsp;&lt;file&gt;</code></td>
 <td>Write a video to the specified path (usually with .avi or .png extension).<br>
-<a href="#fixed-fps"><code>&#8209;&#8209;fixed-fps</code></a> is forced when enabled, but it can be used to change movie FPS.<br>
-<a href="#disable-vsync"><code>&#8209;&#8209;disable-vsync</code></a> can speed up movie writing but makes interaction more difficult.<br>
+<a href="#fixed-fps"><code>&#8209;&#8209;fixed&#8209;fps</code></a> is forced when enabled, but it can be used to change movie FPS.<br>
+<a href="#disable-vsync"><code>&#8209;&#8209;disable&#8209;vsync</code></a> can speed up movie writing but makes interaction more difficult.<br>
 <a href="https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html#command-line-reference"><code>&#8209;&#8209;quit-after</code></a> can be used to specify the number of frames to write.</td>
 </tr>
 
 <tr name="full-screen">
-<td><code>&#8209;&#8209;full-screen</code>, <code>&#8209;f</code></td>
+<td><code>&#8209;&#8209;full&#8209;screen</code>, <code>&#8209;f</code></td>
 <td>Request fullscreen mode.</td>
 </tr>
 
@@ -102,7 +102,7 @@ Lower values make sound playback more reactive but increase CPU usage, and may r
 </tr>
 
 <tr name="always-on-top">
-<td><code>&#8209;&#8209;always-on-top</code>, <code>&#8209;t</code></td>
+<td><code>&#8209;&#8209;always&#8209;on&#8209;top</code>, <code>&#8209;t</code></td>
 <td>Request an always-on-top window.</td>
 </tr>
 
@@ -122,7 +122,7 @@ Lower values make sound playback more reactive but increase CPU usage, and may r
 </tr>
 
 <tr name="single-window">
-<td><code>&#8209;&#8209;single-window</code></td>
+<td><code>&#8209;&#8209;single&#8209;window</code></td>
 <td>Use a single window (no separate subwindows).</td>
 </tr>
 
@@ -137,7 +137,7 @@ Lower values make sound playback more reactive but increase CPU usage, and may r
 </tr>
  
 <tr name="ignore-error-breaks">
-<td><code>&#8209;&#8209;ignore-error-breaks</code></td>
+<td><code>&#8209;&#8209;ignore&#8209;error&#8209;breaks</code></td>
 <td>If debugger is connected, prevents sending error breakpoints.</td>
 </tr>
 
@@ -147,68 +147,68 @@ Lower values make sound playback more reactive but increase CPU usage, and may r
 </tr>
 
 <tr name="gpu-profile">
-<td><code>&#8209;&#8209;gpu-profile</code></td>
+<td><code>&#8209;&#8209;gpu&#8209;profile</code></td>
 <td>Show a GPU profile of the tasks that took the most time during frame rendering.</td>
 </tr>
 
 <tr name="gpu-validation">
-<td><code>&#8209;&#8209;gpu-validation</code></td>
+<td><code>&#8209;&#8209;gpu&#8209;validation</code></td>
 <td>Enable graphics API validation layers for debugging.</td>
 </tr>
 
 <tr name="generate-spirv-debug-info">
-<td><code>&#8209;&#8209;generate-spirv-debug-info</code></td>
+<td><code>&#8209;&#8209;generate&#8209;spirv&#8209;debug&#8209;info</code></td>
 <td>Generate SPIR-V debug information (Vulkan only). This allows source-level shader debugging with RenderDoc.</td>
 </tr>
 
 <tr name="extra-gpu-memory-tracking">
-<td><code>&#8209;&#8209;extra-gpu-memory-tracking</code></td>
+<td><code>&#8209;&#8209;extra&#8209;gpu&#8209;memory&#8209;tracking</code></td>
 <td>
 Enables additional memory tracking (see class reference for <code>RenderingDevice.get_driver_and_device_memory_report()</code> and linked methods). Currently only implemented for Vulkan. Enabling this feature may cause crashes on some systems due to buggy drivers or bugs in the Vulkan Loader. See <a href="https://github.com/godotengine/godot/issues/95967">godotengine/godot#95967</a></td>
 </tr>
 
 <tr name="accurate-breadcrumbs">
-<td><code>&#8209;&#8209;accurate-breadcrumbs</code></td>
+<td><code>&#8209;&#8209;accurate&#8209;breadcrumbs</code></td>
 <td>Force barriers between breadcrumbs. Useful for narrowing down a command causing GPU resets. Currently only implemented for Vulkan.</td>
 </tr>
 
 <tr name="remote-debug">
-<td><code>&#8209;&#8209;remote-debug&nbsp;&lt;uri&gt;</code></td>
+<td><code>&#8209;&#8209;remote&#8209;debug&nbsp;&lt;uri&gt;</code></td>
 <td>Remote debug (<code>&lt;protocol&gt;://&lt;host/IP&gt;[:&lt;port&gt;]</code>, e.g. <code>tcp://127.0.0.1:6007</code>).</td>
 </tr>
 
 <tr name="max-fps">
-<td><code>&#8209;&#8209;max-fps&nbsp;&lt;fps&gt;</code></td>
+<td><code>&#8209;&#8209;max&#8209;fps&nbsp;&lt;fps&gt;</code></td>
 <td>Set a maximum number of frames per second rendered (can be used to limit power usage). A value of 0 results in unlimited framerate.</td>
 </tr>
 
 <tr name="frame-delay">
-<td><code>&#8209;&#8209;frame-delay&nbsp;&lt;ms&gt;</code></td>
+<td><code>&#8209;&#8209;frame&#8209;delay&nbsp;&lt;ms&gt;</code></td>
 <td>Simulate high CPU load (delay each frame by <ms> milliseconds). Do not use as a FPS limiter; use &#8209;&#8209;max-fps instead.</td>
 </tr>
 
 <tr name="time-scale">
-<td><code>&#8209;&#8209;time-scale&nbsp;&lt;scale&gt;</code></td>
+<td><code>&#8209;&#8209;time&#8209;scale&nbsp;&lt;scale&gt;</code></td>
 <td>Force time scale (higher values are faster, 1.0 is normal speed).</td>
 </tr>
 
 <tr name="disable-vsync">
-<td><code>&#8209;&#8209;disable-vsync</code></td>
+<td><code>&#8209;&#8209;disable&#8209;vsync</code></td>
 <td>Forces disabling of vertical synchronization, even if enabled in the project settings. Does not override driver-level V-Sync enforcement.</td>
 </tr>
 
 <tr name="disable-crash-handler">
-<td><code>&#8209;&#8209;disable-crash-handler</code></td>
+<td><code>&#8209;&#8209;disable&#8209;crash&#8209;handler</code></td>
 <td>Disable crash handler when supported by the platform code.</td>
 </tr>
 
 <tr name="fixed-fps">
-<td><code>&#8209;&#8209;fixed-fps&nbsp;&lt;fps&gt;</code></td>
+<td><code>&#8209;&#8209;fixed&#8209;fps&nbsp;&lt;fps&gt;</code></td>
 <td>Force a fixed number of frames per second. This setting disables real-time synchronization.</td>
 </tr>
 
 <tr name="print-fps">
-<td><code>&#8209;&#8209;print-fps</code></td>
+<td><code>&#8209;&#8209;print&#8209;fps</code></td>
 <td>Print the frames per second to the stdout.</td>
 </tr>
 
