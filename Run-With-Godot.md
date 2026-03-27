@@ -1,6 +1,40 @@
+> [!NOTE]
+> Run `godot` with arguments in the project's `game` directory.
+
+### Quick Commands
+<table>
+<tr>
+<th width="500" align="left">Command</td>
+<th width="2000" align="left">Description</td>
+</tr>
+
+<tr name="godot">
+<td><code>godot</code></td>
+<td>Runs OpenVic as if you pressed play in the Godot Editor, without having opened the Godot Editor.</td>
+</tr>
+
+<tr name="godot-e">
+<td><code>godot -e</code></td>
+<td>Opens the project in the Godot Editor.</td>
+</tr>
+
+<tr name="godot--">
+<td><code>godot -- &lt;arguments&gt;</code></td>
+<td>Runs OpenVic like <a href="#godot"><code>godot</code></a> by passing game arguments to <a href="https://docs.godotengine.org/en/stable/classes/class_os.html#class-os-method-get-cmdline-user-args"><code>OS.get_cmdline_user_args()</code></a>. See <a href="#Game-Arguments">Game Arguments</a>.</td>
+</tr>
+
+<tr name="godot-e">
+<td><code>godot&nbsp;&#8209;&#8209;doctool&nbsp;../extension &#8209;&#8209;gdextension&#8209;docs&nbsp;&#8209;&#8209;headless</code></td>
+<td>
+Runs the GDExtension's documentation generator, using <code>extension/doc_classes</code> as the XML documentation directory.<br>
+<code>&#8209;&#8209;headless</code> ensures the engine will not try to run the renderer.<br>
+This is a required step whenever GDExtension bindings are changed.</td>
+</tr>
+</table>
+
 ### Game Arguments
 > [!NOTE]
-> To run specifically for the game instead of Godot as a whole, run the arguments with <code>godot &#8209;&#8209;</code>. 
+> To run specifically for the game instead of Godot as a whole, run the arguments with <code>godot &#8209;&#8209;</code>.
 
 <table>
 <tr>
