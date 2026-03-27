@@ -69,6 +69,13 @@
 <th colspan="4"><h4>C++ Concepts</h4></th>
 </tr>
 
+<tr>
+<th/>
+<th>Notes</th>
+<th/>
+<th/>
+</tr>
+
 <tr name="Class">
 <td>Class</td>
 <td/>
