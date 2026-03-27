@@ -1,4 +1,4 @@
-#### Name Conventions
+### Name Conventions
 <table>
 <tr>
 <th>Type</th>
