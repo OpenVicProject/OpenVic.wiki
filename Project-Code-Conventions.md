@@ -104,6 +104,13 @@
 <td><code>godot::Variant::Type&nbsp;get_type()&nbsp;const</code></td>
 </tr>
 
+<tr name="Private-Function">
+<td>Private&nbsp;Function/Method</td>
+<td>Includes functions not bound for Godot.</td>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose, prefixed with an underscore (<code>_</code>).</td>
+<td><code>static&nbsp;godot::Variant&nbsp;_get_empty_value_for(godot::Variant::Type&nbsp;p_type)</code></td>
+</tr>
+
 <tr name="Macro">
 <td>Macro</td>
 <td/>
