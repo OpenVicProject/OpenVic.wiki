@@ -1,1 +1,11 @@
-TODO
+## Name Conventions
+#### Terms
+- <code name="PascalCase">PascalCase</code>: First letter of each word is uppercase with no underscore between the words. e.g. `HelloWorld`
+- <code name="camelCase">camelCase</code>: First letter of each word is uppercase except for the first word with no underscore between the words. e.g. `helloWorld`
+- <code name="snake_case">snake_case</code>: No capitalization for any word, each word is separated by an underscore `_`. e.g. `hello_world`
+
+### Files
+|Type  |File Suffix|Convention|Example|
+|------|:---------:|----------|-------|
+|Header|`.hpp`     |Named after the primary class/struct/enum for the header, else minimal [`PascalCase`](#PascalCase) describing its purpose. | [`ArgumentParser.hpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.hpp), [`Bind.hpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/Bind.hpp)
+|Source|`.cpp`     |Named after the primary class/struct/enum for the header, else named after its related header. | [`ArgumentParser.cpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.cpp)
