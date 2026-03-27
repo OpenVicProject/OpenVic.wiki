@@ -54,7 +54,7 @@
 <tr name="Source">
 <td>Source</td>
 <td align="center"><code>.cpp</code></td>
-<td>Named after the primary class/struct/enum for the header, else named after its related header.</td>
+<td>Named after its related header, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.cpp"><code>ArgumentParser.cpp</code></a>
 </td>
