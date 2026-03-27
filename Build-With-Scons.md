@@ -1,8 +1,7 @@
-### Quick Commands
-
 > [!NOTE]
 > Run commands in the project's root directory.
 
+### Quick Commands
 <table>
 <tr>
 <th width="500" align="left">Command</td>
