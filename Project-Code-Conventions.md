@@ -1,44 +1,21 @@
-## Name Conventions
-#### Terms
+#### Name Conventions
 <table>
 <tr>
 <th>Type</th>
-<th>Description</th>
-<th>Example</th>
-</tr>
-
-<tr name="PascalCase">
-<td><code>PascalCase</code></td>
-<td>First letter of each word is uppercase with no underscore between the words.</td>
-<td><code>HelloWorld</code></td>
-</tr>
-
-<tr name="camelCase">
-<td><code>camelCase</code></td>
-<td>First letter of each word is uppercase except for the first word with no underscore between the words.</td>
-<td><code>helloWorld</code></td>
-</tr>
-
-<tr name="snake_case">
-<td><code>snake_case</code></td>
-<td>Only lowercase characters, each word is separated by an underscore <code>_</code>.</td>
-<td><code>hello_world</code></td>
-</tr>
-
-<tr name="CAPITAL_SNAKE_CASE">
-<td><code>CAPITAL_SNAKE_CASE</code></td>
-<td>Only uppercase characters, each word is separated by an underscore <code>_</code>.</td>
-<td><code>HELLO_WORLD</code></td>
-</tr>
-</table>
-
-### Files
-<table>
-<tr>
-<th>Type</th>
-<th align="center">File Suffix</th>
+<th></th>
 <th>Convention</th>
 <th>Example</th>
+</tr>
+
+<tr>
+<th colspan="4"><h4>Files</h4></th>
+</tr>
+
+<tr>
+<th/>
+<th>File Suffix</th>
+<th/>
+<th/>
 </tr>
 
 <tr name="C++-Header">
@@ -87,20 +64,97 @@
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/src/Model/unit_colours.gdshader"><code>unit_colours.gdshader</code></a>
 </td>
 </tr>
+
+<tr>
+<th colspan="4"><h4>C++ Concepts</h4></th>
+</tr>
+
+<tr name="Class">
+<td>Class</td>
+<td/>
+<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
+<td><code>class ArgumentParser</code></td>
+</tr>
+
+<tr name="Struct">
+<td>Struct</td>
+<td/>
+<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the struct's purpose.</td>
+<td><code>struct TopBar</code></td>
+</tr>
+
+<tr name="Enum-Name">
+<td>Enum Name</td>
+<td/>
+<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the enum's purpose.</td>
+<td><code>enum BudgetType</code></td>
+</tr>
+
+<tr name="Enum-Value">
+<td>Enum Value</td>
+<td/>
+<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the enum's value, prefixed with the enum's type.</td>
+<td><code>enum BudgetType { BUDGET_TYPE_EXPENSES };</code></td>
+</tr>
+
+<tr name="Function">
+<td>Function/Method</td>
+<td/>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
+<td><code>godot::Variant::Type get_type() const</td>
+</tr>
+
+<tr name="Macro">
+<td>Macro</td>
+<td/>
+<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the macro's purpose, prefixed with <code>OV_</code>.</td>
+<td><code>OV_BIND_METHOD</td>
+</tr>
+
+<tr name="Constant">
+<td>Constant</td>
+<td/>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the constant's purpose.</td>
+<td><code>value_placeholder</td>
+</tr>
+
+<tr name="Variable">
+<td>Variable</td>
+<td/>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
+<td><code>max_height</td>
+</tr>
 </table>
 
-### Classes/Structs
-Classes and structs should generally use [`PascalCase`](#PascalCase).
-
-##### Class/Struct Exceptions
+#### Terms
 <table>
 <tr>
-<th>Exception Type</th>
-<th>Exception Description</th>
-<th>Convention</th>
+<th>Type</th>
+<th>Description</th>
+<th>Example</th>
 </tr>
 
-<tr>
+<tr name="PascalCase">
+<td><code>PascalCase</code></td>
+<td>First letter of each word is uppercase with no underscore between the words.</td>
+<td><code>HelloWorld</code></td>
+</tr>
+
+<tr name="camelCase">
+<td><code>camelCase</code></td>
+<td>First letter of each word is uppercase except for the first word with no underscore between the words.</td>
+<td><code>helloWorld</code></td>
+</tr>
+
+<tr name="snake_case">
+<td><code>snake_case</code></td>
+<td>Only lowercase characters, each word is separated by an underscore <code>_</code>.</td>
+<td><code>hello_world</code></td>
+</tr>
+
+<tr name="CAPITAL_SNAKE_CASE">
+<td><code>CAPITAL_SNAKE_CASE</code></td>
+<td>Only uppercase characters, each word is separated by an underscore <code>_</code>.</td>
+<td><code>HELLO_WORLD</code></td>
 </tr>
 </table>
-
