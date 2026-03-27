@@ -84,14 +84,14 @@
 </tr>
 
 <tr name="Enum-Name">
-<td>Enum Name</td>
+<td>Enum&nbsp;Name</td>
 <td/>
 <td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the enum's purpose.</td>
 <td><code>enum&nbsp;BudgetType</code></td>
 </tr>
 
 <tr name="Enum-Value">
-<td>Enum Value</td>
+<td>Enum&nbsp;Value</td>
 <td/>
 <td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the enum's value, prefixed with the enum's type.</td>
 <td><code>enum&nbsp;BudgetType&nbsp;{&nbsp;BUDGET_TYPE_EXPENSES&nbsp;};</code></td>
