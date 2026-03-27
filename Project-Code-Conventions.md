@@ -41,8 +41,8 @@
 <th>Example</th>
 </tr>
 
-<tr name="Header">
-<td>Header</td>
+<tr name="C++-Header">
+<td>C++ Header</td>
 <td align="center"><code>.hpp</code></td>
 <td>Named after the primary class/struct/enum for the header, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
 <td>
@@ -51,23 +51,47 @@
 </td>
 </tr>
 
-<tr name="Source">
-<td>Source</td>
+<tr name="C++ Source">
+<td>C++ Source</td>
 <td align="center"><code>.cpp</code></td>
-<td>Named after its related header, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
+<td>Named after its related <a href="#C++-Header">header</a>, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.cpp"><code>ArgumentParser.cpp</code></a>
+</td>
+</tr>
+
+<tr name="Scene">
+<td>Scene</td>
+<td align="center"><code>.tscn</code></td>
+<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the scene's purpose.</td>
+<td>
+<a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/src/UI/GameMenu/GameMenu/GameMenu.tscn"><code>GameMenu.tscn</code></a>
+</td>
+</tr>
+
+<tr name="GDScript-Source">
+<td>GDScript Source</td>
+<td align="center"><code>.gd</code></td>
+<td>Named after its related <a href="#Scene">scene</a>, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
+<td>
+<a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/src/UI/GameMenu/GameMenu/GameMenu.gd"><code>GameMenu.gd</code></a>,
+<a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/src/UI/GameMenu/OptionMenu/MonitorDisplaySelector.gd"><code>MonitorDisplaySelector.gd</code></a>
 </td>
 </tr>
 </table>
 
 ### Classes/Structs
+Classes and structs should generally use [`PascalCase`](#PascalCase).
+
+##### Class/Struct Exceptions
 <table>
 <tr>
-<th>Type</th>
-<th>Type Description</th>
+<th>Exception Type</th>
+<th>Exception Description</th>
 <th>Convention</th>
-<th>Example</th>
+</tr>
+
+<tr>
 </tr>
 </table>
 
