@@ -131,6 +131,13 @@
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
 <td><code>max_height</code></td>
 </tr>
+
+<tr name="Template-Typename">
+<td>Template Typename</td>
+<td/>
+<td>Either <code>T</code> or minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the typename's purpose, suffixed with a <code>T</code></td>
+<td><code>template<typename ToT, typename FromT></code></td>
+</tr>
 </table>
 
 #### Terms
