@@ -78,6 +78,15 @@
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/src/UI/GameMenu/OptionMenu/MonitorDisplaySelector.gd"><code>MonitorDisplaySelector.gd</code></a>
 </td>
 </tr>
+
+<tr name="GDShader">
+<td>GDShader</td>
+<td align="center"><code>.gdshader</code></td>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the shader's purpose.</td>
+<td>
+<a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/src/Model/unit_colours.gdshader"><code>unit_colours.gdshader</code></a>
+</td>
+</tr>
 </table>
 
 ### Classes/Structs
