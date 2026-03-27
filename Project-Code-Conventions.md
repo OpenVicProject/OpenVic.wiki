@@ -2,7 +2,8 @@
 #### Terms
 - <code name="PascalCase">PascalCase</code>: First letter of each word is uppercase with no underscore between the words. e.g. `HelloWorld`
 - <code name="camelCase">camelCase</code>: First letter of each word is uppercase except for the first word with no underscore between the words. e.g. `helloWorld`
-- <code name="snake_case">snake_case</code>: No capitalization for any word, each word is separated by an underscore `_`. e.g. `hello_world`
+- <code name="snake_case">snake_case</code>: Only lowercase characters, each word is separated by an underscore `_`. e.g. `hello_world`
+- <code name="CAPITAL_SNAKE_CASE">CAPITAL_SNAKE_CASE</code>: Only uppercase characters, each word is separated by an underscore `_`. e.g. `HELLO_WORLD`
 
 ### Files
 |Type  |File Suffix|Convention|Example|
@@ -13,4 +14,4 @@
 ### Classes/Structs
 |Type|Type Description|Convention|Example|
 |----|----------------|----------|-------|
-
+|
