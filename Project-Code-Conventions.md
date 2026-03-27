@@ -143,7 +143,7 @@
 <td>Template Typename</td>
 <td/>
 <td>Either <code>T</code> or minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the typename's purpose, suffixed with a <code>T</code></td>
-<td><code>template<typename ToT, typename FromT></code></td>
+<td><code>template&lt;typename&nbsp;ToT,&nbsp;typename&nbsp;FromT&gt;</code></td>
 </tr>
 </table>
 
