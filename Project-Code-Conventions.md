@@ -33,12 +33,41 @@
 </table>
 
 ### Files
-|Type  |File Suffix|Convention|Example|
-|------|:---------:|----------|-------|
-|<div name="Header">Header</div>|`.hpp`     |Named after the primary class/struct/enum for the header, else minimal [`PascalCase`](#PascalCase) describing its purpose. | [`ArgumentParser.hpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.hpp), [`Bind.hpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/Bind.hpp)
-|<div name="Source">Source</div>|`.cpp`     |Named after the primary class/struct/enum for the header, else named after its related header. | [`ArgumentParser.cpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.cpp)
+<table>
+<tr>
+<th>Type</th>
+<th align="center">File Suffix</th>
+<th>Convention</th>
+<th>Example</th>
+</tr>
+
+<tr name="Header">
+<td>Header</td>
+<td align="center"><code>.hpp</code></td>
+<td>Named after the primary class/struct/enum for the header, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
+<td>
+<a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.hpp"><code>ArgumentParser.hpp</code></a>,
+<a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/Bind.hpp"><code>Bind.hpp</code></a>
+</td>
+</tr>
+
+<tr name="Source">
+<td>Source</td>
+<td align="center"><code>.cpp</code></td>
+<td>Named after the primary class/struct/enum for the header, else named after its related header.</td>
+<td>
+<a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.cpp"><code>ArgumentParser.cpp</code></a>
+</td>
+</tr>
+</table>
 
 ### Classes/Structs
-|Type|Type Description|Convention|Example|
-|----|----------------|----------|-------|
+<table>
+<tr>
+<th>Type</th>
+<th>Type Description</th>
+<th>Convention</th>
+<th>Example</th>
+</tr>
+</table>
 
