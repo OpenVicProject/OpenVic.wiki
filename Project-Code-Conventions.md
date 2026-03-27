@@ -7,5 +7,10 @@
 ### Files
 |Type  |File Suffix|Convention|Example|
 |------|:---------:|----------|-------|
-|Header|`.hpp`     |Named after the primary class/struct/enum for the header, else minimal [`PascalCase`](#PascalCase) describing its purpose. | [`ArgumentParser.hpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.hpp), [`Bind.hpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/Bind.hpp)
-|Source|`.cpp`     |Named after the primary class/struct/enum for the header, else named after its related header. | [`ArgumentParser.cpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.cpp)
+|<div name="Header">Header</div>|`.hpp`     |Named after the primary class/struct/enum for the header, else minimal [`PascalCase`](#PascalCase) describing its purpose. | [`ArgumentParser.hpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.hpp), [`Bind.hpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/Bind.hpp)
+|<div name="Source">Source</div>|`.cpp`     |Named after the primary class/struct/enum for the header, else named after its related header. | [`ArgumentParser.cpp`](https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.cpp)
+
+### Classes/Structs
+|Type|Type Description|Convention|Example|
+|----|----------------|----------|-------|
+
