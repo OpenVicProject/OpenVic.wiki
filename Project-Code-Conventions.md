@@ -73,56 +73,56 @@
 <td>Class</td>
 <td/>
 <td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
-<td><code>class ArgumentParser</code></td>
+<td><code>class&nbsp;ArgumentParser</code></td>
 </tr>
 
 <tr name="Struct">
 <td>Struct</td>
 <td/>
 <td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the struct's purpose.</td>
-<td><code>struct TopBar</code></td>
+<td><code>struct&nbsp;TopBar</code></td>
 </tr>
 
 <tr name="Enum-Name">
 <td>Enum Name</td>
 <td/>
 <td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the enum's purpose.</td>
-<td><code>enum BudgetType</code></td>
+<td><code>enum&nbsp;BudgetType</code></td>
 </tr>
 
 <tr name="Enum-Value">
 <td>Enum Value</td>
 <td/>
 <td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the enum's value, prefixed with the enum's type.</td>
-<td><code>enum BudgetType { BUDGET_TYPE_EXPENSES };</code></td>
+<td><code>enum&nbsp;BudgetType&nbsp;{&nbsp;BUDGET_TYPE_EXPENSES&nbsp;};</code></td>
 </tr>
 
 <tr name="Function">
 <td>Function/Method</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
-<td><code>godot::Variant::Type get_type() const</td>
+<td><code>godot::Variant::Type&nbsp;get_type()&nbsp;const</code></td>
 </tr>
 
 <tr name="Macro">
 <td>Macro</td>
 <td/>
 <td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the macro's purpose, prefixed with <code>OV_</code>.</td>
-<td><code>OV_BIND_METHOD</td>
+<td><code>OV_BIND_METHOD</code></td>
 </tr>
 
 <tr name="Constant">
 <td>Constant</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the constant's purpose.</td>
-<td><code>value_placeholder</td>
+<td><code>value_placeholder</code></td>
 </tr>
 
 <tr name="Variable">
 <td>Variable</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
-<td><code>max_height</td>
+<td><code>max_height</code></td>
 </tr>
 </table>
 
