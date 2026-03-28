@@ -404,3 +404,6 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
         LongTypeName a, LongTypeName b
     ) const;
     ```
+
+## GDScript Style Guide
+See the [GDScript Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html) in the Godot Engine's Documentation.
