@@ -1,4 +1,13 @@
 ### Name Conventions
+The guideline for names should be the shortest possible to describe the object's purpose, intent, or content without being ambiguous or being confused for something else.
+
+##### Acronyms
+Acronyms in [`PascalCase`](#PascalCase) should be uppercase like PNG.<br>
+Acronyms in [`snake_case`](#snake_case) should be lowercase like png.<br>
+Acronyms in [`CAPITAL_SNAKE_CASE`](#snake_case) should be uppercase like PNG.<br>
+Acronyms in [`camelCase`](#camelCase) should be lowercase like png as the first word, and uppercase otherwise.
+
+#### Case Convention
 <table>
 <tr>
 <th>Type</th>
@@ -21,7 +30,7 @@
 <tr name="C++-Header">
 <td>C++ Header</td>
 <td align="center"><code>.hpp</code></td>
-<td>Named after the primary <a href="#C++-Class">class</a>/<a href="#C++-Struct">struct</a>/<a href="#C++-Enum-Name">enum</a> for the header, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
+<td>Named after the primary <a href="#C++-Class">class</a>/<a href="#C++-Struct">struct</a>/<a href="#C++-Enum-Name">enum</a> for the header, else <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.hpp"><code>ArgumentParser.hpp</code></a>,
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/Bind.hpp"><code>Bind.hpp</code></a>
@@ -31,7 +40,7 @@
 <tr name="C++ Source">
 <td>C++ Source</td>
 <td align="center"><code>.cpp</code></td>
-<td>Named after its related <a href="#C++-Header">header</a>, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
+<td>Named after its related <a href="#C++-Header">header</a>, else <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.cpp"><code>ArgumentParser.cpp</code></a>
 </td>
@@ -40,7 +49,7 @@
 <tr name="Godot-Scene">
 <td>Godot Scene</td>
 <td align="center"><code>.tscn</code></td>
-<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the scene's purpose.</td>
+<td><a href="#PascalCase"><code>PascalCase</code></a> describing the scene's purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/src/UI/GameMenu/GameMenu/GameMenu.tscn"><code>GameMenu.tscn</code></a>
 </td>
@@ -49,7 +58,7 @@
 <tr name="GDScript-Source">
 <td>GDScript Source</td>
 <td align="center"><code>.gd</code></td>
-<td>Named after its related <a href="#Scene">scene</a>, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
+<td>Named after its related <a href="#Scene">scene</a>, else <a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/src/UI/GameMenu/GameMenu/GameMenu.gd"><code>GameMenu.gd</code></a>,
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/src/UI/GameMenu/OptionMenu/MonitorDisplaySelector.gd"><code>MonitorDisplaySelector.gd</code></a>
@@ -59,7 +68,7 @@
 <tr name="GDShader">
 <td>GDShader</td>
 <td align="center"><code>.gdshader</code></td>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the shader's purpose.</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the shader's purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/src/Model/unit_colours.gdshader"><code>unit_colours.gdshader</code></a>
 </td>
@@ -68,7 +77,7 @@
 <tr name="Godot-Resource">
 <td>Godot Resource</td>
 <td align="center"><code>.tres</code></td>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the resource's content/purpose.</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the resource's content/purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/assets/graphics/theme/options_menu.tres"><code>options_menu.tres</code></a>
 </td>
@@ -77,7 +86,7 @@
 <tr name="Godot-Asset">
 <td>Godot Asset</td>
 <td align="center"><code>.png</code>, <code>.ogg</code>, <code>.mp3</code>, <code>.csv</code>, <code>.txt</code></td>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the asset's content/purpose.</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the asset's content/purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/assets/graphics/loading_screen.png"><code>loading_screen.png</code></a>,
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/assets/audio/sfx/click.ogg"><code>click.ogg</code></a>
@@ -98,70 +107,70 @@
 <tr name="C++-Class">
 <td>Class</td>
 <td/>
-<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
+<td><a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
 <td><code>class&nbsp;ArgumentParser</code></td>
 </tr>
 
 <tr name="C++-Struct">
 <td>Struct</td>
 <td/>
-<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the struct's purpose.</td>
+<td><a href="#PascalCase"><code>PascalCase</code></a> describing the struct's purpose.</td>
 <td><code>struct&nbsp;TopBar</code></td>
 </tr>
 
 <tr name="C++-Enum-Name">
 <td>Enum&nbsp;Name</td>
 <td/>
-<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the enum's purpose.</td>
+<td><a href="#PascalCase"><code>PascalCase</code></a> describing the enum's purpose.</td>
 <td><code>enum&nbsp;BudgetType</code></td>
 </tr>
 
 <tr name="C++-Enum-Value">
 <td>Enum&nbsp;Value</td>
 <td/>
-<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the enum's value, prefixed with the enum's type.</td>
+<td><a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the enum's value, prefixed with the enum's type.</td>
 <td><code>enum&nbsp;BudgetType&nbsp;{&nbsp;BUDGET_TYPE_EXPENSES&nbsp;};</code></td>
 </tr>
 
 <tr name="C++-Function">
 <td>Function/Method</td>
 <td/>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
 <td><code>Variant::Type&nbsp;get_type()&nbsp;const</code></td>
 </tr>
 
 <tr name="C++-Private-Function">
 <td>Private&nbsp;Function/Method</td>
 <td>Includes functions not bound for Godot.</td>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose, prefixed with an underscore (<code>_</code>).</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the function's purpose, prefixed with an underscore (<code>_</code>).</td>
 <td><code>Variant&nbsp;_get_empty_value_for(Variant::Type&nbsp;p_type)</code></td>
 </tr>
 
 <tr name="C++-Macro">
 <td>Macro</td>
 <td/>
-<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the macro's purpose, prefixed with <code>OV_</code>.</td>
+<td><a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the macro's purpose, prefixed with <code>OV_</code>.</td>
 <td><code>OV_BIND_METHOD</code></td>
 </tr>
 
 <tr name="C++-Constant">
 <td>Constant</td>
 <td/>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the constant's purpose.</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the constant's purpose.</td>
 <td><code>String value_placeholder;</code></td>
 </tr>
 
 <tr name="C++-Variable">
 <td>Variable</td>
 <td/>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
 <td><code>float max_height;</code></td>
 </tr>
 
 <tr name="C++-Template-Typename">
 <td>Template Typename</td>
 <td/>
-<td>Either <code>T</code> or minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the typename's purpose, suffixed with a <code>T</code></td>
+<td>Either <code>T</code> or <a href="#PascalCase"><code>PascalCase</code></a> describing the typename's purpose, suffixed with a <code>T</code></td>
 <td><code>template&lt;typename&nbsp;ToT,&nbsp;typename&nbsp;FromT&gt;</code></td>
 </tr>
 
@@ -179,70 +188,70 @@
 <tr name="GDScript-Class-Name">
 <td>Class Name</td>
 <td/>
-<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the <code>class_name</code>'s purpose.</td>
+<td><a href="#PascalCase"><code>PascalCase</code></a> describing the <code>class_name</code>'s purpose.</td>
 <td><code>class_name GameDebug</code></td>
 </tr>
 
 <tr name="GDScript-Class">
 <td>Class</td>
 <td/>
-<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
+<td><a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
 <td><code>class BuildingSlot</code></td>
 </tr>
 
 <tr name="GDScript-Enum-Name">
 <td>Enum&nbsp;Name</td>
 <td/>
-<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the enum's purpose.</td>
+<td><a href="#PascalCase"><code>PascalCase</code></a> describing the enum's purpose.</td>
 <td><code>enum&nbsp;BudgetType</code></td>
 </tr>
 
 <tr name="GDScript-Enum-Value">
 <td>Enum&nbsp;Value</td>
 <td/>
-<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the enum's value.</td>
+<td><a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the enum's value.</td>
 <td><code>enum&nbsp;Screen&nbsp;{&nbsp;PRODUCTION&nbsp;}</code></td>
 </tr>
 
 <tr name="GDScript-Function">
 <td>Function/Method</td>
 <td/>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
 <td><code>func&nbsp;start_loading_screen(thread_safe_function)</code></td>
 </tr>
 
 <tr name="GDScript-Private-Function">
 <td>Private&nbsp;Function/Method</td>
 <td>These functions are not meant for general access.</td>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose, prefixed with an underscore (<code>_</code>).</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the function's purpose, prefixed with an underscore (<code>_</code>).</td>
 <td><code>func&nbsp;_setup_compatibility_mode_paths()</code></td>
 </tr>
 
 <tr name="GDScript-Constant">
 <td>Constant</td>
 <td/>
-<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the constant's purpose.</td>
+<td><a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the constant's purpose.</td>
 <td><code>const PRODUCED_GOOD_COUNT</code></td>
 </tr>
 
 <tr name="GDScript-Private-Constant">
 <td>Private Constant</td>
 <td>These constants are not meant for general access, only applies to class constants.</td>
-<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the constant's purpose, prefixed with an underscore (<code>_</code>).</td>
+<td><a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the constant's purpose, prefixed with an underscore (<code>_</code>).</td>
 <td><code>const _INSTANCE_COUNT</code></td>
 </tr>
 
 <tr name="GDScript-Variable">
 <td>Variable</td>
 <td/>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
 <td><code>var source_path : String</code></td>
 </tr>
 
 <tr name="GDScript-Private-Variable">
 <td>Private Variable</td>
 <td>These variables are not meant for general access, only applies to member variables.</td>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose, prefixed with an underscore (<code>_</code>).</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose, prefixed with an underscore (<code>_</code>).</td>
 <td><code>var _map_view : MapView</code></td>
 </tr>
 
@@ -260,21 +269,21 @@
 <tr name="GDShader-Struct">
 <td>Struct</td>
 <td/>
-<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the struct's purpose.</td>
+<td><a href="#PascalCase"><code>PascalCase</code></a> describing the struct's purpose.</td>
 <td><code>struct CornerArgs</code></td>
 </tr>
 
 <tr name="GDShader-Function">
 <td>Function</td>
 <td/>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
 <td><code>vec3 get_map_colour(vec2 uv)</code></td>
 </tr>
 
 <tr name="GDShader-Macro">
 <td>Macro</td>
 <td/>
-<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the macro's purpose.</td>
+<td><a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the macro's purpose.</td>
 <td><code>#define SAMPLE(N)</code></td>
 </tr>
 
@@ -288,7 +297,7 @@
 <tr name="GDShader-Variable">
 <td>Variable</td>
 <td/>
-<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
 <td><code>uint scaled_index</code></td>
 </tr>
 </table>
@@ -307,12 +316,6 @@
 <td><code>HelloWorld</code></td>
 </tr>
 
-<tr name="camelCase">
-<td><code>camelCase</code></td>
-<td>First letter of each word is uppercase except for the first word with no underscore between the words.</td>
-<td><code>helloWorld</code></td>
-</tr>
-
 <tr name="snake_case">
 <td><code>snake_case</code></td>
 <td>Only lowercase characters, each word is separated by an underscore <code>_</code>.</td>
@@ -323,5 +326,11 @@
 <td><code>CAPITAL_SNAKE_CASE</code></td>
 <td>Only uppercase characters, each word is separated by an underscore <code>_</code>.</td>
 <td><code>HELLO_WORLD</code></td>
+</tr>
+
+<tr name="camelCase">
+<td><code>camelCase</code></td>
+<td>First letter of each word is uppercase except for the first word with no underscore between the words.</td>
+<td><code>helloWorld</code></td>
 </tr>
 </table>
