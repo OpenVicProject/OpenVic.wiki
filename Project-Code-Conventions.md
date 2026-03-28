@@ -21,7 +21,7 @@
 <tr name="C++-Header">
 <td>C++ Header</td>
 <td align="center"><code>.hpp</code></td>
-<td>Named after the primary <a href="#Class">class</a>/<a href="#Struct">struct</a>/<a href="#Enum-Name">enum</a> for the header, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
+<td>Named after the primary <a href="#C++-Class">class</a>/<a href="#C++-Struct">struct</a>/<a href="#C++-Enum-Name">enum</a> for the header, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.hpp"><code>ArgumentParser.hpp</code></a>,
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/Bind.hpp"><code>Bind.hpp</code></a>
@@ -37,8 +37,8 @@
 </td>
 </tr>
 
-<tr name="Scene">
-<td>Scene</td>
+<tr name="Godot-Scene">
+<td>Godot Scene</td>
 <td align="center"><code>.tscn</code></td>
 <td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the scene's purpose.</td>
 <td>
@@ -76,74 +76,155 @@
 <th/>
 </tr>
 
-<tr name="Class">
+<tr name="C++-Class">
 <td>Class</td>
 <td/>
 <td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
 <td><code>class&nbsp;ArgumentParser</code></td>
 </tr>
 
-<tr name="Struct">
+<tr name="C++-Struct">
 <td>Struct</td>
 <td/>
 <td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the struct's purpose.</td>
 <td><code>struct&nbsp;TopBar</code></td>
 </tr>
 
-<tr name="Enum-Name">
+<tr name="C++-Enum-Name">
 <td>Enum&nbsp;Name</td>
 <td/>
 <td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the enum's purpose.</td>
 <td><code>enum&nbsp;BudgetType</code></td>
 </tr>
 
-<tr name="Enum-Value">
+<tr name="C++-Enum-Value">
 <td>Enum&nbsp;Value</td>
 <td/>
 <td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the enum's value, prefixed with the enum's type.</td>
 <td><code>enum&nbsp;BudgetType&nbsp;{&nbsp;BUDGET_TYPE_EXPENSES&nbsp;};</code></td>
 </tr>
 
-<tr name="Function">
+<tr name="C++-Function">
 <td>Function/Method</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
 <td><code>Variant::Type&nbsp;get_type()&nbsp;const</code></td>
 </tr>
 
-<tr name="Private-Function">
+<tr name="C++-Private-Function">
 <td>Private&nbsp;Function/Method</td>
 <td>Includes functions not bound for Godot.</td>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose, prefixed with an underscore (<code>_</code>).</td>
 <td><code>Variant&nbsp;_get_empty_value_for(Variant::Type&nbsp;p_type)</code></td>
 </tr>
 
-<tr name="Macro">
+<tr name="C++-Macro">
 <td>Macro</td>
 <td/>
 <td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the macro's purpose, prefixed with <code>OV_</code>.</td>
 <td><code>OV_BIND_METHOD</code></td>
 </tr>
 
-<tr name="Constant">
+<tr name="C++-Constant">
 <td>Constant</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the constant's purpose.</td>
 <td><code>String value_placeholder;</code></td>
 </tr>
 
-<tr name="Variable">
+<tr name="C++-Variable">
 <td>Variable</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
 <td><code>float max_height;</code></td>
 </tr>
 
-<tr name="Template-Typename">
+<tr name="C++-Template-Typename">
 <td>Template Typename</td>
 <td/>
 <td>Either <code>T</code> or minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the typename's purpose, suffixed with a <code>T</code></td>
 <td><code>template&lt;typename&nbsp;ToT,&nbsp;typename&nbsp;FromT&gt;</code></td>
+</tr>
+
+<tr>
+<th colspan="4"><h4>GDScript Concepts</h4></th>
+</tr>
+
+<tr>
+<th/>
+<th>Notes</th>
+<th/>
+<th/>
+</tr>
+
+<tr name="GDScript-Class-Name">
+<td>Class Name</td>
+<td/>
+<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the <code>class_name</code>'s purpose.</td>
+<td><code>class_name GameDebug</code></td>
+</tr>
+
+<tr name="GDScript-Class">
+<td>Class</td>
+<td/>
+<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the class' purpose.</td>
+<td><code>class BuildingSlot</code></td>
+</tr>
+
+<tr name="GDScript-Enum-Name">
+<td>Enum&nbsp;Name</td>
+<td/>
+<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the enum's purpose.</td>
+<td><code>enum&nbsp;BudgetType</code></td>
+</tr>
+
+<tr name="GDScript-Enum-Value">
+<td>Enum&nbsp;Value</td>
+<td/>
+<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the enum's value.</td>
+<td><code>enum&nbsp;Screen&nbsp;{&nbsp;PRODUCTION&nbsp;}</code></td>
+</tr>
+
+<tr name="GDScript-Function">
+<td>Function/Method</td>
+<td/>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
+<td><code>func&nbsp;start_loading_screen(thread_safe_function&nbsp;:&nbsp;Callable)&nbsp;&#8209;>&nbsp;void:</code></td>
+</tr>
+
+<tr name="GDScript-Private-Function">
+<td>Private&nbsp;Function/Method</td>
+<td>These functions are not meant for general access.</td>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose, prefixed with an underscore (<code>_</code>).</td>
+<td><code>func&nbsp;_setup_compatibility_mode_paths()&nbsp;&#8209;>&nbsp;void:</code></td>
+</tr>
+
+<tr name="GDScript-Constant">
+<td>Constant</td>
+<td/>
+<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the constant's purpose.</td>
+<td><code>const PRODUCED_GOOD_COUNT</code></td>
+</tr>
+
+<tr name="GDScript-Private-Constant">
+<td>Private Constant</td>
+<td>These constants are not meant for general access, only applies to member constants.</td>
+<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the constant's purpose, prefixed with an underscore (<code>_</code>).</td>
+<td><code>const _INSTANCE_COUNT</code></td>
+</tr>
+
+<tr name="GDScript-Variable">
+<td>Variable</td>
+<td/>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
+<td><code>var source_path : String</code></td>
+</tr>
+
+<tr name="GDScript-Private-Variable">
+<td>Private Variable</td>
+<td>These variables are not meant for general access, only applies to member variables.</td>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose, prefixed with an underscore (<code>_</code>).</td>
+<td><code>var _map_view : MapView</code></td>
 </tr>
 </table>
 
