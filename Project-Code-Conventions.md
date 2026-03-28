@@ -1,6 +1,11 @@
 > [!NOTE]
 > If anything in this specific repository is found to be breaking these conventions, and the issue has not been previously reported to [our issue tracker](https://github.com/OpenVicProject/OpenVic/issues), submit [a new issue](https://github.com/OpenVicProject/OpenVic/issues/new) describing where and how the convention is being broken.
 
+## File Requirements
+- Encode as UTF-8.
+- Use tabs for indentation.
+- Use LF for end-of-line sequences.
+
 ## Name Conventions
 The guideline for names should be the shortest possible to describe the object's purpose, intent, or content without being ambiguous or being confused for something else.
 
@@ -105,6 +110,13 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
 <th>Notes</th>
 <th/>
 <th/>
+</tr>
+
+<tr name="C++-Namespace">
+<td>Namespace</td>
+<td/>
+<td><a href="#snake_case"><code>snake_case</code></a> describing the namespace's content. Prefer one word names.</td>
+<td><code>namespace&nbsp;OpenVic::detail</code></td>
 </tr>
 
 <tr name="C++-Class">
@@ -342,6 +354,9 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
 > [!NOTE]
 > This style guide refers to general style mandates which are not enforced by `clang-format v22.1.1`. If `clang-format` can be used to enforce the style instead, the mandate will be removed from here. Always run [`pre-commit`](https://pre-commit.com/) to validate style checks.
 
+- <div name="remove-trailing-whitespace" />Always remove trailing whitespace.
+- <div name="header-directive-at-top" />Prefer to keep header <code>#include</code> directives at the top of the file.
+- <div name="OpenVic-namespace" />Always place code within an OpenVic namespace.
 - <div name="avoid-auto" />Avoid the use of the <code>auto</code> keyword except where it is impossible to avoid. This ensures our codebase is readable without a dedicated IDE.
 - <div name="prefer-inline-static-functions" />Prefer <code>inline static</code> member functions to lambdas, unless the function is a one liner like <code>[](int&nbsp;a,&nbsp;int&nbsp;b)&nbsp;&#8209;>&nbsp;bool&nbsp;{ return&nbsp;a&nbsp;>&nbsp;b; }</code> lambda functions can make reading code more difficult and tends to trip up <code>clang-format</code>.
 - <div name="use-pragma-once" />Use <code>#pragma once</code> for C++ headers.
