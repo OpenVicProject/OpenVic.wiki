@@ -65,6 +65,15 @@
 </td>
 </tr>
 
+<tr name="Godot-Resource">
+<td>Godot Resource</td>
+<td align="center"><code>.tres</code></td>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the resource's content/purpose.</td>
+<td>
+<a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/assets/graphics/loading_screen.png"><code>loading_screen.png</code></a>
+</td>
+</tr>
+
 <tr>
 <th colspan="4"><h4>C++ Concepts</h4></th>
 </tr>
