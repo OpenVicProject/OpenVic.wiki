@@ -246,7 +246,7 @@
 </tr>
 
 <tr name="GDShader-Function">
-<td>Function/Method</td>
+<td>Function</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
 <td><code>vec3 get_map_colour(vec2 uv)</code></td>
