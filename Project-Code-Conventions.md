@@ -108,14 +108,14 @@
 <td>Function/Method</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
-<td><code>godot::Variant::Type&nbsp;get_type()&nbsp;const</code></td>
+<td><code>Variant::Type&nbsp;get_type()&nbsp;const</code></td>
 </tr>
 
 <tr name="Private-Function">
 <td>Private&nbsp;Function/Method</td>
 <td>Includes functions not bound for Godot.</td>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose, prefixed with an underscore (<code>_</code>).</td>
-<td><code>static&nbsp;godot::Variant&nbsp;_get_empty_value_for(godot::Variant::Type&nbsp;p_type)</code></td>
+<td><code>Variant&nbsp;_get_empty_value_for(Variant::Type&nbsp;p_type)</code></td>
 </tr>
 
 <tr name="Macro">
@@ -129,14 +129,14 @@
 <td>Constant</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the constant's purpose.</td>
-<td><code>value_placeholder</code></td>
+<td><code>String value_placeholder;</code></td>
 </tr>
 
 <tr name="Variable">
 <td>Variable</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
-<td><code>max_height</code></td>
+<td><code>float max_height;</code></td>
 </tr>
 
 <tr name="Template-Typename">
