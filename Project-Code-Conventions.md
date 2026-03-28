@@ -347,3 +347,9 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
 - <div name="use-pragma-once" />Use <code>#pragma once</code> for C++ headers.
 - <div name="do-not-use-rtti" />Do not use <a href="https://en.wikipedia.org/wiki/Run-time_type_information">Runtime Type Information</a> features, it is generally disabled in our codebases. It has negative performance and binary size impacts and trends towards bad habits.
 - <div name="do-not-use-exceptions" />Do not use <a href="https://en.cppreference.com/w/cpp/language/exceptions.html">Exceptions</a>, <code>try</code>, or <code>catch</code>, they are disabled in our codebases. It has negative performance and binary size impacts. Prefer error codes, <a href="https://docs.godotengine.org/en/latest/engine_details/architecture/common_engine_methods_and_macros.html">Godot's error handling</a>, or OpenVic error handling.
+- <div name="multiple-variables" />You may declare multiple variables at once. Do not declare multiple pointer variables at once.
+- <div name="keep-initialize-with-declaration" />Where possible, keep initialization with the variable's declaration.
+- <div name="keep-initialize-with-declaration" />Where possible, keep initialization with the variable's declaration.
+- <div name="use-const" />Use <code>const</code> wherever a one-time assigned immutable variable is intended, including parameters. Avoid <code>const</code> as class members unless they are <code>static</code>.
+- <div name="prefer-constexpr" />Prefer <code>constexpr</code> to <code>const</code> where possible.
+- <div name="reference-parameter-preferences" />Prefer rvalue reference (<code>Type&&</code>) parameters to <code>const&</code> parameters and const reference (<code>const&</code>) parameters to reference (<code>&</code>) parameters
