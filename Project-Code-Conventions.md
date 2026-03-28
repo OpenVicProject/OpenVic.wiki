@@ -352,6 +352,7 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
 - <div name="keep-initialize-with-declaration" />Where possible, keep initialization with the variable's declaration.
 - <div name="use-const" />Use <code>const</code> wherever a one-time assigned immutable variable is intended, including parameters. Avoid <code>const</code> as class members unless they are <code>static</code>.
 - <div name="prefer-constexpr" />Prefer <code>constexpr</code> to <code>const</code> where possible.
+- <div name="variable-type-specifier-order" />Order type related specifiers like so: <code>&lt;type&gt; const* const</code>, <code>&lt;type&gt; const&</code>, <code>&lt;type&gt;&</code>, <code>&lt;type&gt;&&</code>
 - <div name="reference-parameter-preferences" />Prefer rvalue reference (<code>Type&&</code>) parameters to <code>Type const&</code> parameters and const reference (<code>Type const&</code>) parameters to reference (<code>Type&</code>) parameters.
 - <div name="declarator-specifier-order" />Order specifiers like so:<br>
     <ol type="1">
