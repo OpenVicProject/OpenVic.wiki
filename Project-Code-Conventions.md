@@ -21,7 +21,7 @@
 <tr name="C++-Header">
 <td>C++ Header</td>
 <td align="center"><code>.hpp</code></td>
-<td>Named after the primary <a href="#Class>class</a>/<a href="#Struct">struct</a>/<a href="#Enum-Name">enum</a> for the header, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
+<td>Named after the primary <a href="#Class">class</a>/<a href="#Struct">struct</a>/<a href="#Enum-Name">enum</a> for the header, else minimal <a href="#PascalCase"><code>PascalCase</code></a> describing its purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/ArgumentParser.hpp"><code>ArgumentParser.hpp</code></a>,
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/extension/src/openvic-extension/core/Bind.hpp"><code>Bind.hpp</code></a>
