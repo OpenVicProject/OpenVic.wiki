@@ -356,7 +356,8 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
 
 - <div name="remove-trailing-whitespace" />Always remove trailing whitespace.
 - <div name="header-directive-at-top" />Prefer to keep header <code>#include</code> directives at the top of the file.
-- <div name="OpenVic-namespace" />Always place code within an OpenVic namespace.
+- <div name="OpenVic-namespace" />Always place code within an <code>OpenVic</code> namespace.
+- <div name="using-namespace" />Never use <code>using namespace</code> in any file that'll be included somewhere, you may use <code>using namespace OpenVic;</code> and <code>using namespace godot;</code> inside cpp source files.
 - <div name="avoid-auto" />Avoid the use of the <code>auto</code> keyword except where it is impossible to avoid. This ensures our codebase is readable without a dedicated IDE.
 - <div name="prefer-inline-static-functions" />Prefer <code>inline static</code> member functions to lambdas, unless the function is a one liner like <code>[](int&nbsp;a,&nbsp;int&nbsp;b)&nbsp;&#8209;>&nbsp;bool&nbsp;{ return&nbsp;a&nbsp;>&nbsp;b; }</code> lambda functions can make reading code more difficult and tends to trip up <code>clang-format</code>.
 - <div name="use-pragma-once" />Use <code>#pragma once</code> for C++ headers.
@@ -397,7 +398,7 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
     std::pair<LongTypeName, AnotherLongTypeName>
     a_long_long_long_long_long_function_name(LongTypeName a, LongTypeName b) const;
     ```
-    Prefer
+    Prefer:
     ```c++
     std::pair<LongTypeName, AnotherLongTypeName> a_long_long_long_long_long_function_name( //
         LongTypeName a, LongTypeName b
