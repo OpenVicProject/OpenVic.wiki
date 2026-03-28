@@ -226,6 +226,52 @@
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose, prefixed with an underscore (<code>_</code>).</td>
 <td><code>var _map_view : MapView</code></td>
 </tr>
+
+<tr>
+<th colspan="4"><h4>GDShader Concepts</h4></th>
+</tr>
+
+<tr>
+<th/>
+<th>Notes</th>
+<th/>
+<th/>
+</tr>
+
+<tr name="GDShader-Struct">
+<td>Struct</td>
+<td/>
+<td>Minimal <a href="#PascalCase"><code>PascalCase</code></a> describing the struct's purpose.</td>
+<td><code>struct CornerArgs</code></td>
+</tr>
+
+<tr name="GDShader-Function">
+<td>Function/Method</td>
+<td/>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
+<td><code>vec3 get_map_colour(vec2 uv)</code></td>
+</tr>
+
+<tr name="GDShader-Macro">
+<td>Macro</td>
+<td/>
+<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the macro's purpose.</td>
+<td><code>#define SAMPLE(N)</code></td>
+</tr>
+
+<tr name="GDShader-Constant">
+<td>Constant</td>
+<td/>
+<td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the constant's purpose.</td>
+<td><code>const uint BILLBOARD_COUNT</code></td>
+</tr>
+
+<tr name="GDShader-Variable">
+<td>Variable</td>
+<td/>
+<td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the variable's purpose.</td>
+<td><code>uint scaled_index</code></td>
+</tr>
 </table>
 
 #### Terms
