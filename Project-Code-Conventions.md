@@ -341,3 +341,9 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
 ## Style Guide
 > [!NOTE]
 > This style guide refers to general style mandates which are not enforced by `clang-format v22.1.1`. If `clang-format` can be used to enforce the style instead, the mandate will be removed from here. Always run [`pre-commit`](https://pre-commit.com/) to validate style checks.
+
+- <div name="avoid-auto" />Avoid the use of the `auto` keyword except where it is impossible to avoid. This ensures our codebase is readable without a dedicated IDE.
+- <div name="prefer-inline-static-functions" />Prefer `inline static` member functions to lambdas, unless the function is a one liner like <code>[](int a, int b) -> bool { return a > b; }</code> lambda functions can make reading code more difficult and tends to trip up `clang-format`.
+- <div name="use-pragma-once" />Use <code>#pragma once</code> for C++ headers.
+- <div name="do-not-use-rtti" />Do not use <a href="https://en.wikipedia.org/wiki/Run-time_type_information">Runtime Type Information</a> features, it is generally disabled in our codebases. It has negative performance and binary size impacts and trends towards bad habits.
+- <div name="do-not-use-exceptions" />Do not use <a href="https://en.cppreference.com/w/cpp/language/exceptions.html">Exceptions</a>, <code>try</code>, or <code>catch</code>, they are disabled in our codebases. It has negative performance and binary size impacts.
