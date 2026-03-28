@@ -76,7 +76,7 @@
 
 <tr name="Godot-Asset">
 <td>Godot Asset</td>
-<td align="center"><code>.png</code>, <code>.ogg</code>, <code>.mp3</code>, <code>.csv</code></td>
+<td align="center"><code>.png</code>, <code>.ogg</code>, <code>.mp3</code>, <code>.csv</code>, <code>.txt</code></td>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the asset's content/purpose.</td>
 <td>
 <a href="https://github.com/OpenVicProject/OpenVic/blob/master/game/assets/graphics/loading_screen.png"><code>loading_screen.png</code></a>,
