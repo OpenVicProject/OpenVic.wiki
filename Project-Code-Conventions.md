@@ -5,10 +5,10 @@
 The guideline for names should be the shortest possible to describe the object's purpose, intent, or content without being ambiguous or being confused for something else.
 
 #### Acronyms
-Acronyms in [`PascalCase`](#PascalCase) should be uppercase like PNG.<br>
-Acronyms in [`snake_case`](#snake_case) should be lowercase like png.<br>
-Acronyms in [`CAPITAL_SNAKE_CASE`](#snake_case) should be uppercase like PNG.<br>
-Acronyms in [`camelCase`](#camelCase) should be lowercase like png as the first word, and uppercase otherwise.
+Acronyms in [`PascalCase`](#PascalCase) should be uppercase like `PNG`.<br>
+Acronyms in [`snake_case`](#snake_case) should be lowercase like `png`.<br>
+Acronyms in [`CAPITAL_SNAKE_CASE`](#snake_case) should be uppercase like `PNG`.<br>
+Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the first word, and uppercase otherwise like `PNG`.
 
 ### Case Convention
 <table>
