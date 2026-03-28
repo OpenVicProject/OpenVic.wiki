@@ -208,7 +208,7 @@
 
 <tr name="GDScript-Private-Constant">
 <td>Private Constant</td>
-<td>These constants are not meant for general access, only applies to member constants.</td>
+<td>These constants are not meant for general access, only applies to class constants.</td>
 <td>Minimal <a href="#CAPITAL_SNAKE_CASE"><code>CAPITAL_SNAKE_CASE</code></a> describing the constant's purpose, prefixed with an underscore (<code>_</code>).</td>
 <td><code>const _INSTANCE_COUNT</code></td>
 </tr>
