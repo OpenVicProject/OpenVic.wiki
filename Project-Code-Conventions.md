@@ -186,7 +186,7 @@
 </tr>
 
 <tr name="GDScript-Function">
-<td>Function</td>
+<td>Function/Method</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
 <td><code>func&nbsp;start_loading_screen(thread_safe_function&nbsp;:&nbsp;Callable)&nbsp;&#8209;>&nbsp;void:</code></td>
