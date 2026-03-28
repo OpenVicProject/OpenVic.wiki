@@ -208,14 +208,14 @@
 <td>Function/Method</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
-<td><code>func&nbsp;start_loading_screen(thread_safe_function&nbsp;:&nbsp;Callable)&nbsp;&#8209;>&nbsp;void:</code></td>
+<td><code>func&nbsp;start_loading_screen(thread_safe_function&nbsp;:&nbsp;Callable)</code></td>
 </tr>
 
 <tr name="GDScript-Private-Function">
 <td>Private&nbsp;Function/Method</td>
 <td>These functions are not meant for general access.</td>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose, prefixed with an underscore (<code>_</code>).</td>
-<td><code>func&nbsp;_setup_compatibility_mode_paths()&nbsp;&#8209;>&nbsp;void:</code></td>
+<td><code>func&nbsp;_setup_compatibility_mode_paths()</code></td>
 </tr>
 
 <tr name="GDScript-Constant">
