@@ -208,7 +208,7 @@
 <td>Function/Method</td>
 <td/>
 <td>Minimal <a href="#snake_case"><code>snake_case</code></a> describing the function's purpose.</td>
-<td><code>func&nbsp;start_loading_screen(thread_safe_function&nbsp;:&nbsp;Callable)</code></td>
+<td><code>func&nbsp;start_loading_screen(thread_safe_function)</code></td>
 </tr>
 
 <tr name="GDScript-Private-Function">
