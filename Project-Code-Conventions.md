@@ -338,7 +338,7 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
 </tr>
 </table>
 
-## Style Guide
+## C++ Style Guide
 > [!NOTE]
 > This style guide refers to general style mandates which are not enforced by `clang-format v22.1.1`. If `clang-format` can be used to enforce the style instead, the mandate will be removed from here. Always run [`pre-commit`](https://pre-commit.com/) to validate style checks.
 
@@ -352,4 +352,22 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
 - <div name="keep-initialize-with-declaration" />Where possible, keep initialization with the variable's declaration.
 - <div name="use-const" />Use <code>const</code> wherever a one-time assigned immutable variable is intended, including parameters. Avoid <code>const</code> as class members unless they are <code>static</code>.
 - <div name="prefer-constexpr" />Prefer <code>constexpr</code> to <code>const</code> where possible.
-- <div name="reference-parameter-preferences" />Prefer rvalue reference (<code>Type&&</code>) parameters to <code>const&</code> parameters and const reference (<code>const&</code>) parameters to reference (<code>&</code>) parameters
+- <div name="reference-parameter-preferences" />Prefer rvalue reference (<code>Type&&</code>) parameters to <code>Type const&</code> parameters and const reference (<code>Type const&</code>) parameters to reference (<code>Type&</code>) parameters.
+- <div name="declarator-specifier-order" />Order specifiers like so:<br>
+    <ol type="1">
+    <li><code>extern</code></li>
+    <li><code>inline</code></li>
+    <li><code>static</code></li>
+    <li><code>mutable</code></li>
+    <li><code>constexpr</code></li>
+    <li><code>const</code></li>
+    <li><code>volatile</code></li>
+    </ol>
+- <div name="prefer-class" />Prefer <code>class</code> to <code>struct</code> declarations except when the type is small and contains only public variables, exceptions may exist for small helper member functions.
+- <div name="access-specifier-order" />Prefer to order access specifiers with <code>private</code> first, <code>protected</code> second, and <code>public</code> last. Minimize the amount of access specifiers as much as possible by grouping members together.
+- <div name="group-members" />Group members together by a common purpose, use, or category. Use a newline to seperate member groups. 
+- <div name="prefer-const-functions" />Prefer marking member functions as <code>const</code> if they do not mutate the object instance.
+- <div name="prefer-static-functions" />Prefer marking member functions as <code>static</code> if they do not relate to or access the object instance, exceptions may be made if it makes code easier to read.
+- <div name="enum-vs-enum-class" />Prefer <code>enum class</code> to <code>enum</code> except for any enums bound to Godot.
+- <div name="use-type-alias" />Always use <code>using</code> type alias declarations, never use <code>typedef</code> declarations.
+- <div name="avoid-c-style-cast" />Avoid C-style cases (e.g. <code>(int)float_value</code>), always prefer first <code>static_cast</code>, <code>reinterpret_cast</code> second, and <code>const_cast</code> last. See <a href="#do-not-use-rtti">our guide on RTTI</a> for <code>dynamic_cast</code>. 
