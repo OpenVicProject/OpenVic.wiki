@@ -1,7 +1,7 @@
 > [!NOTE]
 > If anything in this specific repository is found to be breaking these conventions, and the issue has not been previously reported to [our issue tracker](https://github.com/OpenVicProject/OpenVic/issues), submit [a new issue](https://github.com/OpenVicProject/OpenVic/issues/new) describing where and how the convention is being broken.
 
-### Name Conventions
+## Name Conventions
 The guideline for names should be the shortest possible to describe the object's purpose, intent, or content without being ambiguous or being confused for something else.
 
 ##### Acronyms
@@ -10,7 +10,7 @@ Acronyms in [`snake_case`](#snake_case) should be lowercase like png.<br>
 Acronyms in [`CAPITAL_SNAKE_CASE`](#snake_case) should be uppercase like PNG.<br>
 Acronyms in [`camelCase`](#camelCase) should be lowercase like png as the first word, and uppercase otherwise.
 
-#### Case Convention
+### Case Convention
 <table>
 <tr>
 <th>Type</th>
