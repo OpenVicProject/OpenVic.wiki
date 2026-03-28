@@ -1,5 +1,5 @@
 > [!NOTE]
-> If anything in the OpenVic repository is found to be breaking these conventions, and the issue has not been previously reported to [our issue tracker](https://github.com/OpenVicProject/OpenVic/issues), submit [a new issue](https://github.com/OpenVicProject/OpenVic/issues/new) describing where and how the convention is being broken.
+> If anything in this specific repository is found to be breaking these conventions, and the issue has not been previously reported to [our issue tracker](https://github.com/OpenVicProject/OpenVic/issues), submit [a new issue](https://github.com/OpenVicProject/OpenVic/issues/new) describing where and how the convention is being broken.
 
 ### Name Conventions
 The guideline for names should be the shortest possible to describe the object's purpose, intent, or content without being ambiguous or being confused for something else.
