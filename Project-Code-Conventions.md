@@ -370,4 +370,4 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
 - <div name="prefer-static-functions" />Prefer marking member functions as <code>static</code> if they do not relate to or access the object instance, exceptions may be made if it makes code easier to read.
 - <div name="enum-vs-enum-class" />Prefer <code>enum class</code> to <code>enum</code> except for any enums bound to Godot.
 - <div name="use-type-alias" />Always use <code>using</code> type alias declarations, never use <code>typedef</code> declarations.
-- <div name="avoid-c-style-cast" />Avoid C-style cases (e.g. <code>(int)float_value</code>), always prefer first <code>static_cast</code>, <code>reinterpret_cast</code> second, and <code>const_cast</code> last. See <a href="#do-not-use-rtti">our guide on RTTI</a> for <code>dynamic_cast</code>. 
+- <div name="avoid-c-style-cast" />Avoid C-style casts (e.g. <code>(int)float_value</code>), always prefer <code>static_cast</code> first, <code>reinterpret_cast</code> second, and <code>const_cast</code> last. See <a href="#do-not-use-rtti">our guide on RTTI</a> for <code>dynamic_cast</code>. 
