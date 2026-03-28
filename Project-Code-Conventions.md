@@ -338,6 +338,6 @@ Acronyms in [`camelCase`](#camelCase) should be lowercase like `png` as the firs
 </tr>
 </table>
 
-### Style Guide
+## Style Guide
 > [!NOTE]
 > This style guide refers to general style mandates which are not enforced by `clang-format v22.1.1`. If `clang-format` can be used to enforce the style instead, the mandate will be removed from here. Always run [`pre-commit`](https://pre-commit.com/) to validate style checks.
