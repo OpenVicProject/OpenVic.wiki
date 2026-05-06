@@ -3,7 +3,7 @@ Every in-game day goods are produced, wages are paid, events are fired and battl
 For multiplayer, the simulation data must stay synchronised. Transmitting all changes every day is cumbersome and slow.
 Instead we merely transmit the actions taken by the human players. This requires the simulation to be fully deterministic so every instance produces the same result given the same input. As hardware, operation systems and even compilers can behave differently, the code is carefully written in a cross-platform deterministic way that uses a subset of operations guaranteed to produce the same results.
 
-# Fixed point math
+## Fixed point math
 Floating point math is not cross-platform deterministic, integer math is.
 The simulation uses fixed point math instead of floating point math for this reason.
 Fixed points are essentially integers shifted by a hardcoded amount of precision bits.
