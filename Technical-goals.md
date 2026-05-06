@@ -18,3 +18,6 @@ There are alternative container types that avoid this:
 
 # Strong type definitions
 A number can represents many different concepts: mass, velocity, energy, an index, a year, etc. To improve clarity and prevent accidentally mixing concepts, different types are used to represent different things. Foonathan's type_safe is used for this, see [his github](https://github.com/foonathan/type_safe/blob/main/example/strong_typedef.cpp).
+
+# No exceptions
+TODO @spartan?
