@@ -9,7 +9,7 @@ The simulation uses fixed point math instead of floating point math for this rea
 Fixed points are essentially integers shifted by a hardcoded amount of precision bits.
 Note the UI (Godot project) is only local and may use floating points.
 
-# Storing data
+# Storing as passing data
 ## Limit pointer indirection
 Goal: **cache-locality (performance)**
 
@@ -25,6 +25,11 @@ There are alternative container types that avoid this:
 - array<T,SIZE> / C-array [Official documentation](https://en.cppreference.com/w/cpp/container/array.html) requires a compile-time constant size
 - memory::FixedVector<T> [Source](https://github.com/OpenVicProject/OpenVic-Simulation/blob/master/src/openvic-simulation/types/FixedVector.hpp) requires runtime maximum capacity before construction
 - plf::colony<T> [Official documentation](https://www.plflib.org/colony.htm) requires insertion order is unimportant
+
+## Use (forwardable) span
+Goal: **minimal interface**
+
+Most methods only want to read or fill a container and not alter its size. `std::span<T>` [official documentation](https://en.cppreference.com/cpp/container/span) is perfect for that. It provides access to a contiguous segment of values. You can alter the values with non-const spans. If you're just passing the data, use `forwardable_span<T>` ([source](https://github.com/OpenVicProject/OpenVic-Simulation/blob/master/src/openvic-simulation/core/portable/ForwardableSpan.hpp)) which supports forward declared types.
 
 ## Reference, don't copy
 Goal: **data integrity and performance**
