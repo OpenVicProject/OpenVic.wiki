@@ -11,13 +11,13 @@ Note the UI (Godot project) is only local and may use floating points.
 
 # Storing data
 ## Limit pointer indirection
-Goal: **cache-locality**.
+Goal: **cache-locality (performance)**
 
 Store data directly in the owning type. Avoid smart pointers for this.
 To handle missing values, use `std::optional<T>` or use the [null object pattern](https://en.wikipedia.org/wiki/Null_object_pattern).
 
 ## Pointer stability
-Goal: **Prevent Use-After-Free bugs**.
+Goal: **prevent Use-After-Free bugs**
 
 When an item is moved to a different address, existing pointers to the old address become invalid.
 Containers like `std::vector<T>` move elements when growing their capacity.
@@ -27,13 +27,26 @@ There are alternative container types that avoid this:
 - plf::colony<T> [Official documentation](https://www.plflib.org/colony.htm) requires insertion order is unimportant
 
 ## Reference, don't copy
-Goal: **Data integrity and performance**.
+Goal: **data integrity and performance**
 
 Most simulation types (countries, provinces, pops, etc) are both large and mutable. This makes copying them expensive and they miss changes to the data.
 Instead use references `T& name` for both passing data and storing data. Only store types directly `T name` in the type owning the data, like MapInstance storing ProvinceInstances.
 
 # Strong type definitions
+Goal: **improved readability and preventing bugs**
+
 A number can represents many different concepts: mass, velocity, energy, an index, a year, etc. To improve clarity and prevent accidentally mixing concepts, different types are used to represent different things. Foonathan's type_safe is used for this, see [his github](https://github.com/foonathan/type_safe/blob/main/example/strong_typedef.cpp).
+
+# Minimal headers
+Goal: **faster compilation**
+
+## Method bodies in .cpp
+Headers should define _what_ a type does (the interface), while the source file (.cpp) defines _how_ it does it.
+
+## Forward declare types
+If a header file only needs to know that a type exists (for use in a pointer or reference), it should not `#include` the entire definition of that type. Including heavy headers inside other headers creates a web of dependencies where changing one file triggers a massive recompilation of the entire project.
+Instead forward declare the type `struct T;` or `class T;`. You can pass references and pointers to the type, but you can't store it or access its methods.
+
 
 # No Runtime Type Information
 [Runtime Type Information](https://en.wikipedia.org/wiki/Run-time_type_information) (RTTI) often cause anti-patterns that hamper maintainable and scalable code. RTTI also increases the binary's size, build times, the memory allocated to the program on initialization, and when called costs cycles at runtime. While the GDExtension does not disable RTTI as godot-cpp relies upon it, being prohibited ensures there are no accidental uses of its behavior and when our code is compiled it does not include any RTTI costs.
