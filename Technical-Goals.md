@@ -8,13 +8,22 @@ Floating point math is not cross-platform deterministic, integer math is.
 The simulation uses fixed point math instead of floating point math for this reason.
 Fixed points are essentially integers shifted by a hardcoded amount of precision bits.
 
-# Pointer stability
+# Storing data
+## Limit pointer indirection
+Store data directly in the owning type. Avoid smart pointers for this.
+To handle missing values, use `std::optional<T>` or use the [null object pattern](https://en.wikipedia.org/wiki/Null_object_pattern).
+
+## Pointer stability
 When an item is moved to a different address, existing pointers to the old address become invalid.
 Containers like `std::vector<T>` move elements when growing their capacity.
 There are alternative container types that avoid this:
 - array<T,SIZE> / C-array [Official documentation](https://en.cppreference.com/w/cpp/container/array.html) requires a compile-time constant size
 - memory::FixedVector<T> [Source](https://github.com/OpenVicProject/OpenVic-Simulation/blob/master/src/openvic-simulation/types/FixedVector.hpp) requires runtime maximum capacity before construction
 - plf::colony<T> [Official documentation](https://www.plflib.org/colony.htm) requires insertion order is unimportant
+
+## Reference, don't copy
+Most simulation types (countries, provinces, pops, etc) are both large and mutable. This makes copying them expensive and they miss changes to the data.
+Instead use references for both passing data and storing data. Only store types directly in the type owning the data, like MapInstance storing ProvinceInstances.
 
 # Strong type definitions
 A number can represents many different concepts: mass, velocity, energy, an index, a year, etc. To improve clarity and prevent accidentally mixing concepts, different types are used to represent different things. Foonathan's type_safe is used for this, see [his github](https://github.com/foonathan/type_safe/blob/main/example/strong_typedef.cpp).
