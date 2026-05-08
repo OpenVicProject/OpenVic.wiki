@@ -12,11 +12,13 @@ Note the UI (Godot project) is only local and may use floating points.
 # Storing data
 ## Limit pointer indirection
 The Goal: **cache-locality**.
+
 Store data directly in the owning type. Avoid smart pointers for this.
 To handle missing values, use `std::optional<T>` or use the [null object pattern](https://en.wikipedia.org/wiki/Null_object_pattern).
 
 ## Pointer stability
 The Goal: **Prevent Use-After-Free bugs**.
+
 When an item is moved to a different address, existing pointers to the old address become invalid.
 Containers like `std::vector<T>` move elements when growing their capacity.
 There are alternative container types that avoid this:
@@ -26,6 +28,7 @@ There are alternative container types that avoid this:
 
 ## Reference, don't copy
 The Goal: **Data integrity and performance**.
+
 Most simulation types (countries, provinces, pops, etc) are both large and mutable. This makes copying them expensive and they miss changes to the data.
 Instead use references `T& name` for both passing data and storing data. Only store types directly `T name` in the type owning the data, like MapInstance storing ProvinceInstances.
 
