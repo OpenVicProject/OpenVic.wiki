@@ -42,7 +42,7 @@ Most methods only want to read or fill a container and not alter its size. `std:
 ## Construct via emplace
 Goal: **stable pointer from construction**
 
-Contains allow in-place construction of values via their emplace methods, for example [std::vector<T>::emplace_back](https://en.cppreference.com/cpp/container/vector/emplace_back). Just pass the constructor arguments to the emplace method and it constructs the value for you.
+Containers allow in-place construction of values via their emplace methods, for example [std::vector<T>::emplace_back](https://en.cppreference.com/cpp/container/vector/emplace_back). Just pass the constructor arguments to the emplace method and it constructs the value for you.
 
 ## Reference, don't copy
 Goal: **data integrity and performance**
