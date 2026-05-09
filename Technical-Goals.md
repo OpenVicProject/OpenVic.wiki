@@ -47,13 +47,15 @@ Containers allow in-place construction of values via their emplace methods, for 
 ## Reference, don't copy
 Goal: **data integrity and performance**
 
-Most simulation types (countries, provinces, pops, etc) are both large and mutable. This makes copying them expensive and they miss changes to the data.
+Most simulation types (countries, provinces, pops, etc) are both large and/or mutable. This makes copying them expensive and they miss changes to the data.
 Instead use references `T& name` for both passing data and storing data. Only store types directly `T name` in the type owning the data, like MapInstance storing ProvinceInstances.
 
 # Strong type definitions
 Goal: **improved readability and preventing bugs**
 
 A number can represents many different concepts: mass, velocity, energy, an index, a year, etc. To improve clarity and prevent accidentally mixing concepts, different types are used to represent different things. Foonathan's type_safe is used for this, see [his github](https://github.com/foonathan/type_safe/blob/main/example/strong_typedef.cpp).
+
+For strongly-typed indices in the simulation, see [source](https://github.com/OpenVicProject/OpenVic-Simulation/blob/master/src/openvic-simulation/types/TypedIndices.hpp).
 
 # Minimal headers
 Goal: **faster compilation**
