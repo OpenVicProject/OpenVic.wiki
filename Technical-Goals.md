@@ -17,7 +17,7 @@ The simulation uses fixed point math instead of floating point math for this rea
 Fixed points are essentially integers shifted by a hardcoded amount of precision bits.
 Note the UI (Godot project) is only local and may use floating points.
 
-# Storing as passing data
+# Storing and passing data
 ## Limit pointer indirection
 Goal: **cache-locality (performance)**
 
