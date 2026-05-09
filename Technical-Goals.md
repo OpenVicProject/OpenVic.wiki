@@ -1,3 +1,6 @@
+This page outlining technical goals, why we aim for them and how to reach them.
+The overall goal is **high-performance cross-platform deterministic c++ that maintains readability and maintainability**.
+
 # Cross-platform determinism
 Every in-game day goods are produced, wages are paid, events are fired and battles fought. This results in many data changes.
 For multiplayer, the simulation data must stay synchronised. Transmitting all changes every day is cumbersome and slow.
