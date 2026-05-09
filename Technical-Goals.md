@@ -1,6 +1,10 @@
 This page outlining technical goals, why we aim for them and how to reach them.
 
-The overall goal is **high-performance cross-platform deterministic c++ that maintains readability and maintainability**.
+The overarching goals are:
+- cross-platform deterministism
+- maintainability
+- readability
+- high-performance
 
 # Cross-platform determinism
 Every in-game day goods are produced, wages are paid, events are fired and battles fought. This results in many data changes.
