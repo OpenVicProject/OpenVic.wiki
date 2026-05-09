@@ -39,6 +39,11 @@ Goal: **minimal interface**
 
 Most methods only want to read or fill a container and not alter its size. `std::span<T>` [official documentation](https://en.cppreference.com/cpp/container/span) is perfect for that. It provides access to a contiguous segment of values. You can alter the values with non-const spans. If you're just passing the data, use `forwardable_span<T>` ([source](https://github.com/OpenVicProject/OpenVic-Simulation/blob/master/src/openvic-simulation/core/portable/ForwardableSpan.hpp)) which supports forward declared types.
 
+## Construct via emplace
+Goal: **stable pointer from construction**
+
+Contains allow in-place construction of values via their emplace methods, for example [std::vector<T>::emplace_back](https://en.cppreference.com/cpp/container/vector/emplace_back). Just pass the constructor arguments to the emplace method and it constructs the value for you.
+
 ## Reference, don't copy
 Goal: **data integrity and performance**
 
